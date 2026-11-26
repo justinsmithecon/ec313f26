@@ -924,9 +924,9 @@ Capital gains aren't added separately because the full proceeds from selling an 
 ::::
 ::::
 
-- Why it's a consumption tax: a consumption-type VAT taxes wages at the firm, since firms can't deduct them; H&R lets firms deduct wages and taxes them at the individual
-  - The total is the same; only the point of collection moves
-- So it's a VAT *except for the family exemption*, which adds progressivity
+- It's identical to a consumption-type VAT, except that the wage part of value added is taken out of the firm's base and taxed on workers' own returns
+  - Same base, same rate; only who pays the tax on wages changes
+- The point of the split: a personal return can allow for family circumstances, so the family exemption adds progressivity
 - No country has run a personal consumption tax successfully; India and Sri Lanka tried and dropped it
 
 ::: {.notes}
