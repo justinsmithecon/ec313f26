@@ -42,50 +42,64 @@ In this section we will:
 
 ## Defining Externalities
 
-- Absent any market failures, economic theory says private markets lead to [efficient outcomes]{.fg style="color: #5cb85c;"}
-- Resources are allocated to their best possible uses
+- Absent any market failures, economic theory says competitive markets lead to [efficient&nbsp;outcomes]{.fg style="color: #5cb85c;"}
 - This is the [first fundamental theorem of welfare economics]{.fg style="color: #2780e3;"}
 - However, in some cases, private markets fail to achieve efficiency
 - One important source of [market failure]{.fg style="color: #c7254e;"} is externalities
 
 ::: {.callout-important}
 ## Definition
-An **externality** is a cost or benefit imposed on a third party not involved in a market transaction.
+An **externality** is a cost or benefit that one person's or firm's activity imposes on someone else, and that doesn't work through market prices.
+:::
+
+- If an effect works only through prices, it isn't an externality
+  - Example: newcomers move to a city and bid up rents
+
+::: {.notes}
+The intro deck said externalities affect "third parties not involved in a transaction". This version is sharper. It counts a loud party, where nobody is buying or selling, and it leaves out harm that comes through prices. Effects that work through prices are sometimes called pecuniary externalities (fn 1), but the book drops the term.
 :::
 
 ## Defining Externalities
 
 :::: columns
-::: {.column width="50%"}
+:::: {.column width="50%"}
 - Some examples of [negative externalities]{.fg style="color: #c7254e;"}
   - [Carbon emissions]{.fg style="color: #555;"}: burning fossil fuels harms the environment
-  - [Crypto mining]{.fg style="color: #555;"}: high energy consumption increases greenhouse gases
+  - [Crypto mining]{.fg style="color: #555;"}: high energy consumption can increase greenhouse gases
   - [Noise pollution]{.fg style="color: #555;"}: loud nightclubs disturb nearby residents
   - [Fertilizer runoff]{.fg style="color: #555;"}: agricultural chemicals contaminate water
-:::
+::::
 
-::: {.column width="50%"}
+:::: {.column width="50%"}
 - Some examples of [positive externalities]{.fg style="color: #5cb85c;"}
   - [Vaccinations]{.fg style="color: #555;"}: reduce disease spread, benefiting others
-  - [Education]{.fg style="color: #555;"}: contributes to a more productive society
-  - [Public parks]{.fg style="color: #555;"}: enhance community well-being and property values
+  - [Education]{.fg style="color: #555;"}: benefits to others, beyond the graduate's own higher wage
   - [Research and development]{.fg style="color: #555;"}: innovations lead to widespread benefits
-:::
+::::
 ::::
 
 ## David Suzuki on Externalities
 
 ![](images/clipboard-1930023091.png){fig-align="center"} ![](images/clipboard-2341951063.png){fig-align="center"}
 
+::: {.notes}
+This is from a 2012 Globe and Mail opinion piece by Mike Moffatt. He criticizes David Suzuki for saying that economists call nature's services an externality because they don't care about them. The second quote is from an interview, as Moffatt reports it.
+
+In economics, the word means close to the opposite. It names a cost or benefit that prices miss, and this whole deck is about fixing that.
+
+Suzuki has a point about measurement, though. Some damage, like lost biodiversity, is hard to put a value on. We come back to that when we ask how big the damage is.
+:::
+
+
 ## Defining Externalities
 
 - Economic problem with externalities
   - When externalities are present, private markets may not allocate resources efficiently
-  - [Negative externalities]{.fg style="color: #c7254e;"} can lead to [overproduction]{.fg style="color: #c7254e;"} of harmful goods
-  - [Positive externalities]{.fg style="color: #5cb85c;"} can lead to [underproduction]{.fg style="color: #c7254e;"} of beneficial goods
+  - [Negative externalities]{.fg style="color: #c7254e;"} can lead to [overproduction]{.fg style="color: #c7254e;"} of goods with harmful side effects
+  - [Positive externalities]{.fg style="color: #5cb85c;"} can lead to [underproduction]{.fg style="color: #c7254e;"} of goods with beneficial side effects
 - In these instances, there are possible solutions to the inefficiency
-  - [Private solutions]{.fg style="color: #555;"}: negotiation between affected parties (Coase theorem)
-  - [Public solutions]{.fg style="color: #555;"}: government intervention through taxes, subsidies, or regulations
+  - [Private solutions]{.fg style="color: #555;"}: negotiation between affected parties (Coase theorem), mergers, or social&nbsp;conventions
+  - [Public solutions]{.fg style="color: #555;"}: government intervention through taxes, subsidies, emissions fees, permits, or regulations
 
 ## Characteristics of Externalities
 
@@ -93,39 +107,47 @@ An **externality** is a cost or benefit imposed on a third party not involved in
   - Usually think of firms polluting
   - Individuals can also create externalities (e.g., loud parties, smoking in public)
 - They are [reciprocal]{.fg style="color: #2780e3;"}
-  - One party's actions can create externalities for another party, and vice versa
-  - Example: a factory polluting a river affects downstream residents, but protesting and restricting them affects the factory's operations
+  - Stopping the harm to one party imposes a cost on the other
+  - Example: a factory polluting a river affects downstream residents, but restricting the factory affects its operations
 - Can be [positive]{.fg style="color: #5cb85c;"} or [negative]{.fg style="color: #c7254e;"}
   - Negative externalities impose costs on others (e.g., pollution)
-  - Positive externalities provide benefits to others (e.g., education)
+  - Positive externalities provide benefits to others (e.g., vaccination)
 
 ## Characteristics of Externalities
 
 - Sometimes hard to distinguish from [public goods]{.fg style="color: #2780e3;"}
   - Public goods are goods that are non-excludable and non-rivalrous
-  - Externalities can sometimes have similar characteristics (e.g., clean air)
-  - Key difference is [intention]{.fg style="color: #2780e3;"}
-    - Externalities are unintended side effects of economic activities
-    - Public goods are intentionally provided for the benefit of all
-  - Example: public fireworks are both a public good and create externalities
-    - Created intentionally for everyone to enjoy
-    - But people living nearby may experience noise pollution (negative externality)
+  - Example: clean air is a public good, and the pollution that damages it is an externality
+- Key difference is [intention]{.fg style="color: #2780e3;"}
+  - Externalities are unintended side effects of economic activities
+  - Public goods are intentionally provided for the benefit of all
+- Example: public fireworks are both a public good and create externalities
+  - Created intentionally for everyone to enjoy
+  - But people living nearby may experience noise pollution (negative externality)
 
-## {background-color="#f0f4f8"}
+## iClicker Question {background-color="#f0f4f8"}
 
-::: {style="text-align: center; font-size: 1.3em;"}
-**Think About It**
+Which of these is an&nbsp;externality?
 
-Consider your daily routine --- commuting to campus, streaming music, ordering food delivery. What externalities (positive or negative) do these activities generate, and who are the third parties affected? Are there any externalities you create that you had never considered before?
+A\) A new food truck makes a nearby diner cut its prices\
+B) A bakery pays more for flour because other bakeries are buying more\
+C) A camper leaves food out, and it draws bears to other campsites\
+D) A roofer does dangerous work, and is paid enough extra to make up for the risk\
+E) A runner's training wears out their own knees
+
+::: {.notes}
+Answer: C. The other campers are harmed directly, not through a price. Nobody buys or sells anything, and it doesn't matter: an externality doesn't need a market transaction.
+
+B is the trap: the other bakeries' buying does hurt this one, but only by raising the price of flour. What the bakery loses, flour sellers gain. A works through prices too: the diner gets less for each meal, and its customers pay less. D: the risk is already priced into the wage. E: the cost falls on the person who makes the choice. Anyone who rejects C because there's no transaction is using the "third party to a transaction" definition.
 :::
 
 # Inefficiency of Externalities
 
 ## Negative Externalities
 
-- Inefficiency of externalities comes from the divergence between [private]{.fg style="color: #2780e3;"} and [social]{.fg style="color: #2780e3;"} costs/benefits
-  - Individuals involved in a market transaction only consider their private costs and benefits
-  - Typically ignore the social costs
+- Inefficiency of externalities comes from the divergence between [private]{.fg style="color: #2780e3;"} and [social]{.fg style="color: #2780e3;"}&nbsp;costs/benefits
+  - Individuals only consider their private costs and benefits
+  - Typically ignore the external costs
 - With negative externalities this leads to [overproduction]{.fg style="color: #c7254e;"}
 - In this section we outline how that happens
 
@@ -133,71 +155,136 @@ Consider your daily routine --- commuting to campus, streaming music, ordering f
 
 - Consider two individuals
   - [Azul]{.fg style="color: #555;"}: operates factory that dumps waste into a river
-  - [Jules]{.fg style="color: #555;"}: fisherman downstream from Azul's factory
+  - [Jules]{.fg style="color: #555;"}: fishes downstream from Azul's factory
 - Water pollution affects Jules' ability to fish
 - Nobody owns the river that is polluted
   - This is key to the externality
-  - If someone owned the river, a price mechanism could be established to account for pollution
+  - If someone owned the river, a price mechanism could be established to account&nbsp;for&nbsp;pollution
   - But without ownership, it is used at a zero price
 - The water is a scarce resource that can be used up
   - Polluting it reduces the amount of clean water available for others
 
 ## Negative Externalities
 
-- Consider how much output Azul chooses to produce
-- He faces [private marginal cost (PMC)]{.fg style="color: #2780e3;"} and [private marginal benefit (PMB)]{.fg style="color: #2780e3;"}
-  - The costs and benefits that apply only to him
+:::: columns
+:::: {.column width="50%"}
+```{r echo=FALSE, fig.width=6, fig.height=4.8, dpi=150}
+library(tidyverse)
+
+# The functions in Figure 5.2
+pmb <- function(q) 200 - 2 * q
+pmc <- function(q) 20 + q
+md  <- function(q) q
+smc <- function(q) pmc(q) + md(q)
+
+blue <- "#2780e3"; orange <- "#f0ad4e"; green <- "#5cb85c"; red <- "#c7254e"
+payment <- "#8a8f98"  # tax revenue and subsidy payments (orange is only for MD)
+
+# A straight curve from Q = 0 to Q = to, with its label at (x, y)
+add_curve <- function(f, to, colour, label, x, y) {
+  list(
+    annotate("segment", x = 0, y = f(0), xend = to, yend = f(to),
+             colour = colour, linewidth = 1.3),
+    annotate("text", x = x, y = y, label = label, hjust = 0, size = 5.5,
+             colour = colour, fontface = "bold")
+  )
+}
+
+# Dashed lines from a point to each axis
+add_guides <- function(q, p) {
+  list(
+    annotate("segment", x = q, xend = q, y = 0, yend = p,
+             linetype = "dashed", colour = "grey55"),
+    annotate("segment", x = 0, xend = q, y = p, yend = p,
+             linetype = "dashed", colour = "grey55")
+  )
+}
+
+add_axes <- function(q_breaks, p_breaks) {
+  list(
+    scale_x_continuous(breaks = q_breaks, limits = c(0, 114), expand = c(0, 0)),
+    scale_y_continuous(breaks = p_breaks, limits = c(0, 210), expand = c(0, 0),
+                       labels = scales::label_dollar()),
+    labs(x = "Q, output per year", y = NULL),
+    coord_cartesian(clip = "off"),
+    theme_minimal(base_size = 16),
+    theme(
+      legend.position = "none",
+      panel.grid = element_blank(),
+      axis.line = element_line(colour = "grey30"),
+      axis.text = element_text(colour = "grey20", size = 17)
+    )
+  )
+}
+
+pmb_curve <- add_curve(pmb, 100, blue, "PMB", 88, 40)
+pmc_curve <- add_curve(pmc, 95, blue, "PMC", 97, 116)
+md_curve  <- add_curve(md, 95, orange, "MD", 97, 94)
+smc_curve <- add_curve(smc, 80, red, "SMC", 82, 182)
+
+chart_1 <- ggplot() +
+  add_guides(60, 80) +
+  pmb_curve + pmc_curve +
+  add_axes(c(0, 60, 100), c(0, 20, 80, 200))
+
+chart_1
+```
+::::
+
+:::: {.column width="50%"}
+- Azul faces [private marginal cost (PMC)]{.fg style="color: #2780e3;"} and [private marginal benefit (PMB)]{.fg style="color: #2780e3;"}
   - Ignores the costs imposed on others
-- Azul produces where PMB = PMC
-
-## Negative Externalities
-
-:::::: columns
-:::: {.column width="50%"}
-::: {layout="[[-1], [1], [-1]]"}
-![](images/clipboard-655968617.jpeg)
-:::
-::::
-
-::: {.column width="50%"}
-- Azul's private benefit (PMB) and cost (PMC) depicted to the left
 - The PMC is upward sloping
-  - Costs increase as output increases
+  - Each extra unit costs more
 - PMB is downward sloping
-  - Benefits decrease as output increases
+  - Azul uses all the output, and each extra unit is worth less
 - Produce where PMB = PMC
-- Output $Q_1$
+- Output $Q_1 = 60$ ([Figure 5.2]{.fg style="color: #555;"}: PMB = 200 − 2Q, PMC&nbsp;=&nbsp;20&nbsp;+&nbsp;Q)
+::::
+::::
+
+::: {.notes}
+The functions are PMB = 200 − 2Q and PMC = 20 + Q. These are marginal, not total: Azul's total benefit keeps rising until Q = 100, where PMB reaches zero.
+
+If Azul sold the output in a competitive market instead of using it, PMB would be flat at the market price (fn 2).
 :::
-::::::
 
 ## Negative Externalities
 
-:::::: columns
+:::: columns
 :::: {.column width="50%"}
-::: {layout="[[-1], [1], [-1]]"}
-![](images/clipboard-655968617.jpeg)
-:::
+```{r echo=FALSE, fig.width=6, fig.height=4.8, dpi=150}
+ggplot() +
+  add_guides(60, 80) +
+  pmb_curve + pmc_curve + md_curve +
+  add_axes(c(0, 60, 100), c(0, 20, 80, 200))
+```
 ::::
 
-::: {.column width="50%"}
-- Azul's production also creates damage to the river
+:::: {.column width="50%"}
+- Azul's production also creates damage to&nbsp;the&nbsp;river
   - This damage imposes costs on Jules
-- Assume that the [marginal damage (MD)]{.fg style="color: #c7254e;"} increases with output
+- Assume that the [marginal damage (MD)]{.fg style="color: #c7254e;"} to Jules, in dollars, increases with output
   - Each additional unit of output causes more damage than the last
-- Depicted on graph as the upward sloping MD curve
-:::
-::::::
+- Depicted on graph as the upward sloping MD&nbsp;curve (MD = Q)
+::::
+::::
 
 ## Negative Externalities
 
-:::::: columns
+:::: columns
 :::: {.column width="50%"}
-::: {layout="[[-1], [1], [-1]]"}
-![](images/clipboard-655968617.jpeg)
-:::
+```{r echo=FALSE, fig.width=6, fig.height=4.8, dpi=150}
+chart_2 <- ggplot() +
+  add_guides(60, 80) + add_guides(45, 110) +
+  pmb_curve + pmc_curve + md_curve + smc_curve +
+  add_axes(c(0, 45, 60, 100), c(0, 20, 80, 110, 200))
+
+chart_2
+```
 ::::
 
-::: {.column width="50%"}
+:::: {.column width="50%"}
 - The [social cost]{.fg style="color: #2780e3;"} of production includes both the private cost and the damage to others
 
 ::: {.callout-note}
@@ -205,161 +292,179 @@ Consider your daily routine --- commuting to campus, streaming music, ordering f
 Social marginal cost (SMC) = PMC + MD
 :::
 
-- SMC curve lies above the PMC curve by the amount of MD
-- SMC is what costs Azul would face if they had to pay for the damage they cause
-- Assume that the private and social benefits are the same (PMB = SMB)
-- From a social point of view, optimum is where PMB = SMC
-:::
-::::::
-
-## Negative Externalities
-
-- Ignoring the negative externality leads to [overproduction]{.fg style="color: #c7254e;"}
-  - Too much cost to society relative to the benefits
-- This creates an inefficiency
-- We can quantify the inefficiency using the graph
-- Figure on next slide shows the inefficiency with some hypothetical numbers
-
-## Negative Externalities
-
-:::::: columns
-:::: {.column width="50%"}
-::: {layout="[[-1], [1], [-1]]"}
-![](images/clipboard-385464620.jpeg)
-:::
+- SMC is the marginal cost Azul would face if they had to pay for the damage they cause
+- Assume that the private and social marginal benefits are the same (PMB = SMB)
+- From a social point of view, optimum is where SMB = SMC, [at $Q^* = 45$]{style="white-space: nowrap;"}
+::::
 ::::
 
-::: {.column width="50%"}
+::: {.notes}
+MD = Q, so SMC = 20 + 2Q. PMB = PMC: 200 − 2Q = 20 + Q gives Q = 60, at \$80. SMB = SMC: 200 − 2Q = 20 + 2Q gives Q = 45, at \$110.
+:::
+
+## Negative Externalities
+
+:::: columns
+:::: {.column width="50%"}
+```{r echo=FALSE, fig.width=6, fig.height=4.8, dpi=150}
+chart_1
+```
+
+[\$5,400 is worked from Figure 5.2's functions]{.fg style="color: #555; font-size: 0.75em;"}
+::::
+
+:::: {.column width="50%"}
 - Suppose we produce where PMB = PMC
 - Total benefit to Azul from production is area under PMB curve
   - Like adding up marginal benefits for each unit produced
 - Total cost to Azul is area under PMC curve
-- **Net** to Azul gain is area between total benefit and total cost
+- **Net** gain to Azul is the area between the two curves, out to 60 units: \$5,400
+::::
+::::
+
+::: {.notes}
+The gap between the curves starts at 200 − 20 = 180 and closes at 60 units, so the area is ½ × 60 × 180 = 5,400.
 :::
-::::::
 
 ## Negative Externalities
 
-:::::: columns
+:::: columns
 :::: {.column width="50%"}
-::: {layout="[[-1], [1], [-1]]"}
-![](images/clipboard-385464620.jpeg)
-:::
+```{r echo=FALSE, fig.width=6, fig.height=4.8, dpi=150}
+dcg <- tibble(q = c(45, 45, 60), p = c(110, 65, 80))
+dhg <- tibble(q = c(45, 60, 60), p = c(110, 140, 80))
+
+# dhg is red when it's a loss and green when it's a gain
+gains_chart <- function(dhg_fill) {
+  ggplot() +
+    geom_polygon(data = dcg, aes(q, p), fill = blue, alpha = 0.35) +
+    geom_polygon(data = dhg, aes(q, p), fill = dhg_fill, alpha = 0.5) +
+    add_guides(45, 65) + add_guides(60, 80) + add_guides(45, 110) + add_guides(60, 140) +
+    pmb_curve + pmc_curve + md_curve + smc_curve +
+    annotate("text", x = c(45, 42, 64.5, 63.5), y = c(124, 57, 91, 135),
+             label = c("d", "c", "g", "h"), size = 5.5, fontface = "italic") +
+    add_axes(c(0, 45, 60, 100), c(0, 20, 65, 80, 110, 140, 200))
+}
+
+gains_chart(red)
+```
 ::::
 
-::: {.column width="50%"}
+:::: {.column width="50%"}
 - From a societal point of view, we need to account for damage to Jules
-- Total damage to Jules is area beneath MD curve between private and social optimum
-  - Area abfe
+- The *extra* damage to Jules from producing 60 instead of 45 is the area beneath the MD curve between those outputs
 - It is equivalent to the area between PMC and SMC curves
-  - Area cdhg
-- There is a [societal loss]{.fg style="color: #c7254e;"} of area dhg
-  - Overproduction means costs to society exceed benefits
+  - Area *cdhg*: \$787.50
+- There is a [societal loss]{.fg style="color: #c7254e;"} of area *dhg*: \$450
+  - The last 15 units cost society more than they're worth
+::::
+::::
+
+::: {.notes}
+The extra damage isn't the total damage. Total damage is the area under MD from zero: \$1,800 at 60 units, and still \$1,012.50 at 45. Even at 60 units, total benefits are greater than total costs: society's total is 5,400 − 1,800 = \$3,600, compared with \$4,050 at 45 units. The totals in this note are worked from Figure 5.2's functions. The \$787.50 and \$450 are the book's.
 :::
-::::::
 
 ## Negative Externalities
 
-:::::: columns
+:::: columns
 :::: {.column width="50%"}
-::: {layout="[[-1], [1], [-1]]"}
-![](images/clipboard-385464620.jpeg)
-:::
+```{r echo=FALSE, fig.width=6, fig.height=4.8, dpi=150}
+gains_chart(green)
+```
 ::::
 
-::: {.column width="50%"}
+:::: {.column width="50%"}
 - What happens if we reduce output to the [social optimum]{.fg style="color: #5cb85c;"}?
 - There is a gain for Jules, but a loss for Azul
-- Jules gains area cdhg
-  - Reduction in production means less harm to him
-- Azul loses area dcg
+- Jules gains area *cdhg*: \$787.50
+- Azul loses area *dcg*: \$337.50
   - Produces less and benefits less privately
-- Society gains area dhg
+- Society gains area *dhg*: \$450
+  - Counts a dollar to each of them the same
+- Jules still bears some damage: the efficient amount of pollution isn't zero
+::::
+::::
+
+::: {.notes}
+These are the book's numbers. Azul: ½ × 15 × 45 = 337.50. Jules: 337.50 + ½ × 15 × 60 = 787.50. Society: 787.50 − 337.50 = 450. Counting a dollar to Azul and a dollar to Jules the same is a value judgment (p. 79).
+
+Discussion: Azul is worse off. Is it enough that society gains on net, or should the losers be compensated?
 :::
-::::::
+
+## iClicker Question {background-color="#f0f4f8"}
+
+A quarry has been told to produce less than it wants to. At its new output, the last load of gravel is worth \$900, costs the quarry \$700 and does \$300 of dust damage to its neighbours. The first loads are worth far more than their full cost. What would be&nbsp;efficient?
+
+A\) More output, because a load is worth more than it costs the quarry\
+B) More output, because a load is worth more than the damage it does\
+C) Less output, until the dust does no damage\
+D) Less output, until a load is worth its full cost, including the dust\
+E) The new output, because the quarry has already cut back
+
+::: {.notes}
+Answer: D. The last load costs society \$700 + \$300 = \$1,000 and is worth only \$900, so output is still too high. As output falls, a load is worth more and (with the usual curves) costs less. Stop when the two are equal. Some dust damage is still left at that point.
+
+C is the trap: the efficient amount of pollution usually isn't zero. Cutting back further would give up loads worth more than their full cost. A leaves out the damage, as the quarry does. B compares the load's value with the damage alone and forgets the \$700. E: cutting back is a step in the right direction, but that doesn't make it the right amount.
+:::
 
 ## Negative Externalities
 
 - What activities tend to pollute and cause negative externalities?
-  - Manufacturing and industrial processes
-  - Transportation (cars, trucks, airplanes)
-  - Energy production (coal, oil, natural gas)
-  - Agriculture (fertilizers, pesticides, livestock)
-  - Waste disposal (landfills, incineration)
-  - Many of these produce smog, which pollutes the air and travels long distances
+  - Manufacturing, transportation, energy production, agriculture and waste disposal
+  - Many of these produce smog, which travels long distances, so it's hard to tell who caused&nbsp;it
 - Which pollutants do harm?
-  - [Particulate matter (PM2.5 and PM10)]{.fg style="color: #555;"}: tiny particles that can penetrate lungs and cause respiratory issues
-  - [Nitrogen oxides (NOx) and sulfur dioxide (SO2)]{.fg style="color: #555;"}: contribute to acid rain and respiratory problems
-
-## Negative Externalities
-
+  - [Particulate matter (PM2.5 and PM10)]{.fg style="color: #555;"}: can penetrate lungs and cause respiratory issues
+  - [Nitrogen oxides (NOx) and sulfur dioxide (SO2)]{.fg style="color: #555;"}: acid rain and respiratory problems
+  - [Greenhouse gases]{.fg style="color: #555;"}: contribute to climate change
 - What is the value of the damage?
   - Difficult to measure precisely
-  - Economists have used differences in house prices in areas with different levels of pollution
-  - Illustrates how much people are willing to pay to avoid pollution
+  - Economists compare house prices to estimate what people would pay for cleaner air
   - But can be complicated by other factors affecting house prices
 
-## {background-color="#f0f4f8"}
-
-::: {style="text-align: center; font-size: 1.3em;"}
-**Think About It**
-
-In the Azul and Jules example, moving to the social optimum makes society better off overall, but Azul is individually worse off. If you were a policymaker, how would you think about compensating the "losers" from policies that correct externalities? Is it enough that society gains on net?
-:::
-
 ## Positive Externalities
 
-- Less salient, but some production leads to [positive externalities]{.fg style="color: #5cb85c;"}
-  - [Vaccinations]{.fg style="color: #555;"}: reduce disease spread, benefiting others
-  - [Education]{.fg style="color: #555;"}: educated individuals contribute to a more informed and productive society
-  - [Public parks]{.fg style="color: #555;"}: green spaces enhance community well-being and property values
-  - [Research and development]{.fg style="color: #555;"}: innovations can lead to widespread technological advancements
-- Can lead to similar inefficiencies
-  - This time due to [underproduction]{.fg style="color: #c7254e;"}
-
-## Positive Externalities
-
-:::::: columns
+:::: columns
 :::: {.column width="50%"}
-::: {layout="[[-1], [1], [-1]]"}
-![](images/clipboard-65760440.jpeg)
-:::
+![](images/clipboard-65760440.jpeg){width="720"}
 ::::
 
-::: {.column width="50%"}
+:::: {.column width="50%"}
+- One firm's research and development (R&D) also lowers other firms'&nbsp;costs
 - Private and social costs are assumed equal
-- Private and social benefits differ by an [external marginal benefit]{.fg style="color: #5cb85c;"}
+- Private and social benefits differ by an [external marginal benefit (EMB)]{.fg style="color: #5cb85c;"}
 
 ::: {.callout-note}
 ## Key Relationship
 SMB = PMB + EMB
 :::
 
-- Optimum ignoring externalities is where PMB = PMC
-- Social optimum is where SMB = PMC
-  - At higher level of output
+- Optimum ignoring externalities is $R_1$, where PMB&nbsp;=&nbsp;PMC
+- Social optimum is $R^*$, where SMB = PMC
+  - $R^*$ is higher than $R_1$: [underproduction]{.fg style="color: #c7254e;"}
+::::
+::::
+
+::: {.notes}
+This is Figure 5.3. The horizontal axis is research per year, not output. Other firms don't pay because the results become general knowledge. Patents only partly fix that (fn 6).
 :::
-::::::
 
 ## Positive Externalities
 
-:::::: columns
+:::: columns
 :::: {.column width="50%"}
-::: {layout="[[-1], [1], [-1]]"}
-![](images/clipboard-65760440.jpeg)
-:::
+![](images/clipboard-65760440.jpeg){width="720"}
 ::::
 
-::: {.column width="50%"}
-- Can illustrate inefficiency using areas on the graph
-- The unrealized benefit to society from underproduction is area under EMB
-  - Equivalently, area between PMB and SMB curves bcda
+:::: {.column width="50%"}
+- Can illustrate inefficiency using areas on the&nbsp;graph
+- The unrealized benefit to *other firms* is the area under EMB from $R_1$ to $R^*$
+  - Equivalently, area between PMB and SMB curves, *bcda*
 - If we move to the social optimum
-  - Society gains area bcda
-  - Individual loses acd through extra production
-- Total gain is area abc
-:::
-::::::
+  - Other firms gain area *bcda*
+  - This firm loses *acd* through extra research
+- Total gain to society is area *abc*
+::::
+::::
 
 # Private Solutions to Externalities
 
@@ -370,116 +475,118 @@ SMB = PMB + EMB
 - In the case of externalities, [private solutions]{.fg style="color: #2780e3;"} are sometimes possible
 - Issue with externalities is that [property rights]{.fg style="color: #2780e3;"} are not well defined
   - Example: nobody owns the river that Azul pollutes
-- Can be solved by allocating property rights
+- Can sometimes be solved by allocating property rights
 
 ## Coase Theorem
 
 ::: {.callout-important}
 ## Coase Theorem
-If property rights are well defined and transaction costs are low, private parties can negotiate to resolve externalities efficiently --- regardless of who owns the property rights.
+If property rights are well defined, transaction costs are low, and owners can tell who caused the damage and legally stop it, private parties can negotiate to resolve externalities efficiently --- regardless of who owns the property&nbsp;rights.
 :::
 
 - Suppose Azul owns the river
   - Azul has the right to pollute
-  - Would be willing to not produce an extra unit if he is paid PMB-PMC or more
+  - Would be willing to not produce an extra unit if paid PMB-PMC or more
   - Jules would pay Azul to not produce if the payment is less than MD
   - Payments could happen if MD > PMB-PMC
 
 ## Coase Theorem
 
-:::::: columns
+:::: columns
 :::: {.column width="50%"}
-::: {layout="[[-1], [1], [-1]]"}
-![](images/clipboard-385464620.jpeg)
-:::
+```{r echo=FALSE, fig.width=6, fig.height=4.8, dpi=150}
+chart_2
+```
 ::::
 
-::: {.column width="50%"}
+:::: {.column width="50%"}
 - Suppose Azul owns the river and is currently producing the private optimum
-  - Marginal damage at that point is ef
+  - Marginal damage there is \$60 (MD = Q)
   - PMB-PMC for Azul is zero
-  - Jules could pay to not produce that unit
+  - Jules could pay Azul to not produce that&nbsp;unit
 - At every output above the social optimum MD > PMB-PMC
   - Jules could pay Azul to reduce output
 - At social optimum MD = PMB-PMC
-  - No further mutually beneficial trades possible
-:::
-::::::
-
-## Coase Theorem
-
-- Bargaining also works if Jules owns the river
-  - Azul would pay Jules to allow pollution
-- Azul would pay up to PMB-PMC to pollute
-- Jules takes that payment if it is more than MD
-- Bargaining stops where PMB-PMC = MD
-
-## Coase Theorem
-
-:::::: columns
-:::: {.column width="50%"}
-::: {layout="[[-1], [1], [-1]]"}
-![](images/clipboard-385464620.jpeg)
-:::
+  - No further mutually beneficial trades&nbsp;possible
+::::
 ::::
 
-::: {.column width="50%"}
-- Consider starting at zero and moving up
-- Will Azul produce the next unit?
-- At low levels of output, PMB-PMC is large, and MD is small
-  - Worth it for Azul to produce and pay for damage
-- As more units are produced, PMB-PMC falls and MD rises
-- They are equal when production reaches social optimum
+::: {.notes}
+PMB-PMC is the vertical gap between Azul's two curves: 0 at 60 units and \$45 at 45 units, where MD is also \$45.
 :::
-::::::
 
 ## Coase Theorem
 
-- Coase won a Nobel prize for this insight into externalities
+:::: columns
+:::: {.column width="50%"}
+```{r echo=FALSE, fig.width=6, fig.height=4.8, dpi=150}
+chart_2
+```
+::::
+
+:::: {.column width="50%"}
+- Bargaining also works if Jules owns the river
+  - Azul would pay up to PMB-PMC to pollute
+  - Jules takes that payment if it is more than&nbsp;MD
+- At low levels of output, PMB-PMC is large and MD is small, so Azul pays to produce
+- As more units are produced, PMB-PMC falls and MD rises
+- They are equal when production reaches social optimum
+- Same output either way, but the owner is better&nbsp;off
+::::
+::::
+
+::: {.notes}
+If Azul owns the river, Jules pays Azul between \$337.50 (Azul's loss) and \$787.50 (Jules's gain), depending on bargaining strength. Those are the book's numbers. If Jules owns it, Azul pays at least \$1,012.50, the damage at 45 units (worked from Figure 5.2's functions). So whoever gets the property rights is better off.
+:::
+
+## Coase Theorem
+
+- This insight comes from Nobel laureate Ronald Coase
 - However, there are [limitations]{.fg style="color: #c7254e;"}
   - Transaction costs may be high
   - Many parties may be involved
   - Property rights may be hard to define or enforce
-- Air pollution is good example of these problems
+  - It may be hard to tell who caused the damage
+- Air pollution is a good example of these problems
   - Many polluters and many affected parties
   - Hard to assign property rights to air
 
-## Mergers
+::: {.notes}
+Government action has transaction costs too, and they may not be lower (fn 7).
 
-- The Coase Theorem is an example of [internalizing an externality]{.fg style="color: #2780e3;"}
+Discussion: why do private solutions so rarely solve large-scale problems like climate change?
+:::
+
+## iClicker Question {background-color="#f0f4f8"}
+
+The smell from a pig farm costs the inn next door \$600 a month. Covering the manure pit would stop the smell and cost \$400 a month. The farm has the legal right to make the smell, and bargaining is free. A court then gives the inn the right to clean air. What happens before and after the&nbsp;ruling?
+
+A\) Before: the pit isn't covered. After: the farm covers it\
+B) Before: the inn pays the farm \$400 to \$600 to cover it. After: the farm covers it at its own cost\
+C) Before and after: the inn pays the farm \$400 to \$600 to cover it\
+D) Before: the inn pays the farm \$400 to \$600 to cover it. After: the pit isn't covered, and the farm pays the inn at least \$600\
+E) Before: the pit isn't covered. After: the farm covers it and pays the inn \$600
+
+::: {.notes}
+Answer: B. While the farm has the right, the inn pays it between \$400 and \$600 a month to cover the pit. Once the inn has the right, the farm covers the pit itself for \$400, because that's cheaper than paying the inn at least \$600 to put up with the smell. The pit is covered either way, because stopping the smell costs less than the damage it does. The right decides who pays.
+
+A is the trap: having the right to make the smell doesn't mean the farm will. Turning down the inn's offer has an opportunity cost. C misses that the right is worth money, and it has changed hands. D gets the first part right, but passes up the cheaper option after the ruling: covering the pit costs \$400. E makes A's mistake and also charges the farm twice: once the smell is gone, there's nothing left to compensate.
+:::
+
+## Mergers and Social Conventions
+
+- Bargaining is an example of [internalizing an externality]{.fg style="color: #2780e3;"}
   - Making it part of the costs or benefits of the decision maker
 - Another way to internalize an externality is through [mergers]{.fg style="color: #2780e3;"}
-  - If Azul and Jules merge into one firm, the externality disappears
-  - The new firm considers both private costs and damages
-
-## Social Conventions
-
+  - If Azul and Jules merge, the new firm considers both private costs and damages
+  - It still pollutes, but only the efficient amount
 - Sometimes [social conventions]{.fg style="color: #2780e3;"} can help solve externalities
   - People may voluntarily reduce negative externalities to avoid social disapproval
-  - Example: littering, smoking in public
+  - Example: not littering
 - However, social conventions may not be sufficient for large-scale externalities
   - Example: climate change requires coordinated action beyond social norms
 
-## {background-color="#f0f4f8"}
-
-::: {style="text-align: center; font-size: 1.3em;"}
-**Discussion**
-
-The Coase Theorem suggests that private bargaining can resolve externalities if property rights are clear and transaction costs are low. Why do you think private solutions so rarely solve large-scale environmental problems like climate change? What specific features of climate change make it resistant to Coasean bargaining?
-:::
-
 # Public Solutions to Externalities
-
-## Introduction
-
-- This is a class in public economics, so it is natural to consider government intervention
-- Government can use [taxes]{.fg style="color: #2780e3;"}, [subsidies]{.fg style="color: #2780e3;"}, or [regulations]{.fg style="color: #2780e3;"} to address externalities
-- This is a feasible approach when private solutions are not possible or insufficient
-  - There are many situations where private solutions fail
-- Government approaches are or have been used in practice to address carbon emissions
-  - [Carbon tax]{.fg style="color: #555;"}
-  - [Cap and trade]{.fg style="color: #555;"}
-  - [Regulations]{.fg style="color: #555;"}
 
 ## Pigouvian Taxes for Negative Externalities
 
@@ -489,267 +596,430 @@ The Coase Theorem suggests that private bargaining can resolve externalities if 
 
 ::: {.callout-important}
 ## Definition
-A **Pigouvian tax** is a tax equal to the marginal damage at the socially optimal level of output.
+A **Pigouvian tax** is a tax on each unit of a polluter's *output*, equal to the marginal damage at the socially optimal level of&nbsp;output.
 :::
 
 - As with other taxes, this imposes a cost on the producer
   - Changes their incentives to account for the externality
 
+::: {.notes}
+The producer legally pays the tax, but who bears it is a separate question (Chapter 14). Azul uses all the output, so there's no buyer to pass the tax on to. That won't be true in most markets.
+
+The chapter summary says the tax is on pollution, but p. 85 puts it on output. A tax on pollution itself is an emissions fee, which comes later.
+:::
+
 ## Pigouvian Taxes for Negative Externalities
 
-:::::: columns
+:::: columns
 :::: {.column width="50%"}
-::: {layout="[[-1], [1], [-1]]"}
-![](images/ros55466_0504.jpg){fig-align="center"}
-:::
+```{r echo=FALSE, fig.width=6, fig.height=4.8, dpi=150}
+pmc_45 <- list(
+  annotate("segment", x = 0, y = pmc(0) + 45, xend = 88, yend = pmc(88) + 45,
+           colour = blue, linewidth = 1.3, linetype = "longdash"),
+  annotate("text", x = 90, y = 152, label = "PMC + $45", hjust = 0, size = 5.5,
+           colour = blue, fontface = "bold")
+)
+
+ggplot() +
+  annotate("rect", xmin = 0, xmax = 45, ymin = 65, ymax = 110,
+           fill = payment, alpha = 0.45) +
+  geom_polygon(data = dhg, aes(q, p), fill = green, alpha = 0.5) +
+  add_guides(45, 110) +
+  annotate("segment", x = 0, xend = 45, y = 65, yend = 65,
+           linetype = "dashed", colour = "grey55") +
+  annotate("segment", x = 60, xend = 60, y = 0, yend = 140,
+           linetype = "dashed", colour = "grey55") +
+  pmb_curve + pmc_curve + smc_curve + pmc_45 +
+  annotate("text", x = 1.5, y = 126, label = "Revenue\n$2,025",
+           hjust = 0, size = 6, lineheight = 0.9) +
+  annotate("text", x = 62, y = 108, label = "$450", hjust = 0, size = 6,
+           colour = "#2f7d32", fontface = "bold") +
+  add_axes(c(0, 45, 60, 100), c(0, 20, 65, 110, 200))
+```
+
+[Worked from Figure 5.2's functions]{.fg style="color: #555; font-size: 0.75em;"}
 ::::
 
-::: {.column width="50%"}
-- The socially optimal output is where PMB = SMC
+:::: {.column width="50%"}
+- The socially optimal output is where SMB&nbsp;=&nbsp;SMC
 - But private producers only consider PMC
 - Pigouvian tax shifts PMC up to intersect PMB at the social optimum
-  - Private producers now face the full social cost of production
-- The tax equals the vertical distance between PMC and SMC at the social optimum
-- Revenues equal height of the tax times quantity produced
+  - Azul now faces the full social cost of the *last* unit
+- The tax equals the vertical distance between PMC and SMC at the social optimum: \$45
+- Revenues equal height of the tax times quantity produced: \$45 × 45 = \$2,025
+- Most taxes create an excess burden, but this one removes an inefficiency: \$450 (green)
+::::
+::::
+
+::: {.notes}
+This is based on Figure 5.4, with Figure 5.2's numbers. It leaves out MD and adds the \$450 gain (area dhg in Figure 5.2). PMC + 45 is parallel to PMC, so it isn't SMC. It equals SMC only at 45 units.
+
+The revenue isn't the damage. Jules still bears \$1,012.50 of damage at 45 units (worked from the functions). The revenue is a transfer to the government, not a cost to society.
+
+Two 45s: the efficient output is 45 units and the tax is \$45. They match only because MD = Q in this example.
 :::
-::::::
 
 ## Pigouvian Taxes for Negative Externalities
 
-- Graph makes pigouvian tax seem straightforward
+- The graph makes the Pigouvian tax seem straightforward
 - But depends on knowing the [marginal damage function]{.fg style="color: #c7254e;"}
   - Difficult to measure in practice
 - In practice, governments may not get the tax at the perfect level
   - But even an approximate tax can improve efficiency
+- With an income tax already in place, the efficient pollution tax *can* be lower than marginal damage ([Chapter 15]{.fg style="color: #555;"})
+
+::: {.notes}
+The efficiency deck's double-dividend slide said we'd come back to pollution taxes here. A pollution tax raises prices, which lowers the real wage, so it adds to the distortion the income tax already causes (Parry and Oates, 2000, from that deck). The \$45 is the right rate when there are no other distortions.
+:::
+
+## iClicker Question {background-color="#f0f4f8"}
+
+A Pigouvian tax on cement is set at the efficient rate. The government then doubles it to raise more revenue. Output falls again. If there are no other distortions, what happens to the tax's efficiency&nbsp;gain?
+
+A\) It gets bigger, because output and damage fall even further\
+B) It gets bigger, as long as the tax raises more revenue\
+C) It stays the same, because the extra revenue is just a transfer\
+D) It gets smaller, unless the extra revenue goes to the people harmed\
+E) It gets smaller, because some of the lost output was worth more than its full cost
+
+::: {.notes}
+Answer: E. The efficient rate had already stopped every unit that cost society more than it was worth. Doubling the tax also stops units worth more than their full cost, including the damage, so it creates an excess burden.
+
+With Azul and Jules (worked from Figure 5.2's functions): doubling the \$45 tax to \$90 cuts output from 45 to 30. Revenue *rises* from \$2,025 to \$2,700, but the whole \$450 gain is lost.
+
+C is the trap: the revenue is a transfer, but the extra drop in output isn't. A counts the damage prevented and leaves out what the lost output was worth. B treats revenue as the gain. D: who gets the revenue matters for fairness, but paying the people harmed doesn't bring back the lost output.
+:::
 
 ## Pigouvian Subsidies for Negative Externalities
 
 - Pigouvian taxes are a natural way to address negative externalities
-  - Acts like a punishment for harmful behavior
-- But the optimal output can also be achieved by *subsidizing* polluters
+  - Acts like a punishment for harmful behaviour
+- But the optimal output can also be achieved by *subsidizing* polluters, if the number of firms is&nbsp;fixed
   - Paying the polluter to reduce output
-- The subsidy would equal the marginal damage at the social optimum
+- The subsidy for each unit not produced would equal the marginal damage at the social&nbsp;optimum
 - Any production above the social optimum would be discouraged by the subsidy
 
 ## Pigouvian Subsidies for Negative Externalities
 
-:::::: columns
+:::: columns
 :::: {.column width="50%"}
-::: {layout="[[-1], [1], [-1]]"}
-![](images/ros55466_0505.jpg){fig-align="center"}
-:::
+```{r echo=FALSE, fig.width=6, fig.height=4.8, dpi=150}
+ggplot() +
+  annotate("rect", xmin = 45, xmax = 60, ymin = 65, ymax = 110,
+           fill = payment, alpha = 0.55) +
+  add_guides(60, 80) + add_guides(45, 110) +
+  annotate("segment", x = 0, xend = 45, y = 65, yend = 65,
+           linetype = "dashed", colour = "grey55") +
+  pmb_curve + pmc_curve + pmc_45 +
+  annotate("text", x = 62, y = 106, label = "$675", hjust = 0, size = 6) +
+  add_axes(c(0, 45, 60, 100), c(0, 20, 65, 80, 110, 200))
+```
+
+[Worked from Figure 5.2's functions]{.fg style="color: #555; font-size: 0.75em;"}
 ::::
 
-::: {.column width="50%"}
-- Consider producing $Q_1$ initially
-- Where $PMB = PMC$
-- Government offers subsidy equal to MD at social optimum for each unit not produced
-  - This **increases** the private marginal cost
-  - Cost = PMC + foregone subsidy
+:::: {.column width="50%"}
+- Consider producing $Q_1 = 60$ initially
+- Government offers subsidy equal to MD at social optimum (\$45) for each unit not&nbsp;produced
+  - Cost = PMC + forgone subsidy
   - Shifts the cost curve up
-- Acts the same way as the tax
-:::
-::::::
-
-## Pigouvian Subsidies for Negative Externalities
-
-:::::: columns
-:::: {.column width="50%"}
-::: {layout="[[-1], [1], [-1]]"}
-![](images/ros55466_0505.jpg){fig-align="center"}
-:::
+- Gives Azul the same incentive as the tax
+- It is now optimal to produce at the social&nbsp;optimum
+- The government pays the height of the subsidy times the reduction in quantity: \$45&nbsp;×&nbsp;15&nbsp;=&nbsp;\$675
+::::
 ::::
 
-::: {.column width="50%"}
-- It is now optimal to produce at the social optimum
-- The government must pay money for each unit not produced
-  - Equals the height of the subsidy times the reduction in quantity from $Q_1$ to $Q^*$
+::: {.notes}
+This is based on Figure 5.5, with Figure 5.2's numbers. It leaves out SMC and MD. Azul's input costs, PMC, haven't changed. The extra \$45 is an opportunity cost: what they give up by making one more unit.
+
+The incentive is the same, but who pays is the reverse. Azul pays \$2,025 under the tax and receives \$675 under the subsidy. The \$675 depends on counting from 60 units (fn 13).
 :::
-::::::
 
 ## Pigouvian Subsidies for Negative Externalities
 
 - Pigouvian subsidies for negative externalities are [problematic]{.fg style="color: #c7254e;"}
   - Politically difficult to justify paying polluters
-  - Requires government to have funds to pay subsidies
-    - Could require taxes elsewhere
-  - Would increase firm profits and draw firms into the industry
-- There are some real world examples
-  - EV rebates
-  - Subsidies for renewable energy production
+  - Requires government to have funds to pay subsidies, which could require taxes elsewhere
+  - Would increase firm profits and draw firms into the industry, so total pollution could rise
+- EV rebates and subsidies for renewable energy production are different
+  - They make a cleaner *substitute* cheaper, instead of paying polluters to produce less
 
 ## Emissions Fees for Negative Externalities
 
-- A subtle detail about the pigouvian tax is that it is levied on *output*
+- An important detail about the Pigouvian tax is that it is levied on *output*
   - Tax gives the incentive to reduce output
   - But does not directly target emissions
   - Could be that the firm installs a pollution control technology instead of reducing output
-  - In the case of the pigouvian tax, the tax bill would be the same
+  - In the case of the Pigouvian tax, the tax bill would be the same
 - An alternative is an [emissions fee]{.fg style="color: #2780e3;"}
   - A tax on the amount of pollution emitted
   - Directly targets the externality
-  - Still provides the incentive to reduce emissions through any means
+  - Provides the incentive to reduce emissions through any means
 
 ## Emissions Fees for Negative Externalities
 
-:::::: columns
-:::: {.column width="50%"}
-::: {layout="[[-1], [1], [-1]]"}
-![](images/ros55466_0506.jpg){fig-align="center"}
-:::
+:::: columns
+:::: {.column width="45%"}
+![](images/ros55466_0506.jpg){width="620"}
 ::::
 
-::: {.column width="50%"}
-- Graph depicts costs on vertical axis, emissions on horizontal
+:::: {.column width="55%"}
+- Graph depicts costs on vertical axis, emissions on&nbsp;horizontal
 - [Marginal damage (MD)]{.fg style="color: #c7254e;"} increases with emissions
   - There is a benefit to reducing emissions
-- [Marginal abatement cost (MAC)]{.fg style="color: #2780e3;"} increases with abatement
+- [Marginal abatement cost (MAC)]{.fg style="color: #2780e3;"} increases with&nbsp;abatement
   - Abatement reduces emissions, but is costly
   - Read this curve from right to left
   - i.e. at $E_0$ emissions, abatement is zero and MAC is zero
 - Without emissions fee, firm emits $E_0$
-:::
-::::::
+::::
+::::
 
 ## Emissions Fees for Negative Externalities
 
-:::::: columns
-:::: {.column width="50%"}
-::: {layout="[[-1], [1], [-1]]"}
-![](images/ros55466_0506.jpg){fig-align="center"}
-:::
+:::: columns
+:::: {.column width="45%"}
+![](images/ros55466_0506.jpg){width="620"}
 ::::
 
-::: {.column width="50%"}
-- There are net societal benefits to reducing emissions from $E_0$ to $E^*$
-  - Reducing emissions reduces damage
-  - There are costs, but benefits exceed costs
-- Without some intervention, firm would not incur the cost of abatement despite societal benefit
-- Government can impose an emissions fee equal to MD at $E^*$
-  - This incentivizes the firm to reduce emissions to the social optimum
-:::
-::::::
-
-## Emissions Fees for Negative Externalities
-
-:::::: columns
-:::: {.column width="50%"}
-::: {layout="[[-1], [1], [-1]]"}
-![](images/ros55466_0506.jpg){fig-align="center"}
-:::
+:::: {.column width="55%"}
+- There are net societal benefits to reducing emissions from $E_0$ to $E^*$, the social&nbsp;optimum
+  - Costs are *acd*, but benefits are *abcd*
+- Without some intervention, firm would not incur the cost of abatement
+- Government can impose an emissions fee $f^*$ equal to MD at $E^*$
+- Firm reduces emissions until MAC = $f^*$, at $E^*$
+  - Before that point, the fee is higher than MAC, so worth doing
+  - Beyond that point, MAC exceeds $f^*$, so not worth further abatement
+::::
 ::::
 
-::: {.column width="50%"}
-- Imagine reducing emissions by one unit below $E_0$
-  - Firm incurs cost of MAC
-  - But avoids paying the emissions fee equal to f
-  - Emissions fee is higher, so worth doing
-- Firm continues reducing emissions until MAC = f
-  - This occurs at $E^*$, the social optimum
-  - Beyond that point, MAC exceeds f, so not worth further abatement
+::: {.notes}
+The net gain is the area abc. The fee payment, f* × E*, is a transfer to the government, not a cost to society (fn 15).
 :::
-::::::
 
 ## Emissions Fees for Negative Externalities
 
 - What if there are multiple polluters?
   - Each firm has different abatement costs
-  - Each firm has different levels of pollution
+  - Firms can start with different levels of pollution
   - But fee is the same for each polluter
 - Mechanism works the same way
-  - Each firm reduces emissions until MAC = f
-  - Firms with [low abatement costs]{.fg style="color: #5cb85c;"} reduce more
-  - Firms with [high abatement costs]{.fg style="color: #c7254e;"} reduce less
+  - Each firm reduces emissions until MAC = $f^*$
+  - Firms with [low *marginal* abatement costs]{.fg style="color: #5cb85c;"} reduce more
+  - Firms with [high *marginal* abatement costs]{.fg style="color: #c7254e;"} reduce less
+
+## Emissions Fees for Negative Externalities {.nostretch}
+
+```{r echo=FALSE, fig.width=11.5, fig.height=4.2, dpi=200, out.width="1150px", fig.align="center"}
+# Figures 5.7 and 5.8: both firms on one dollar scale, with Madrid's axis
+# starting at x = 145
+mac_a <- function(e) 180 - 2 * e
+mac_m <- function(e) 225 - 2.5 * e
+at_m <- 145
+
+add_firm <- function(mac, at, name, label, emissions, prices) {
+  list(
+    annotate("segment", x = at, xend = at + 106, y = 0, yend = 0, colour = "grey30"),
+    annotate("segment", x = at, xend = at, y = 0, yend = 240, colour = "grey30"),
+    annotate("segment", x = at, xend = at + 90, y = mac(0), yend = 0,
+             colour = blue, linewidth = 1.5),
+    annotate("text", x = at + 24, y = mac(24) + 16, label = label, parse = TRUE,
+             hjust = 0, size = 7.5, colour = blue),
+    annotate("text", x = at + emissions, y = -9, label = emissions, vjust = 1,
+             size = 7.5, colour = "grey20"),
+    annotate("text", x = at - 2, y = prices, label = names(prices), hjust = 1,
+             size = 7.5, colour = "grey20"),
+    annotate("text", x = at + 53, y = -50, label = paste0(name, "'s emissions"),
+             size = 7, colour = "grey20")
+  )
+}
+
+# A dashed line up to MAC, and one across unless the fee line already covers it
+add_mac_guide <- function(mac, at, e, across = TRUE) {
+  list(
+    annotate("segment", x = at + e, xend = at + e, y = 0, yend = mac(e),
+             linetype = "dashed", colour = "grey55"),
+    if (across) annotate("segment", x = at, xend = at + e, y = mac(e), yend = mac(e),
+                         linetype = "dashed", colour = "grey55")
+  )
+}
+
+add_fee <- function(to) {
+  annotate("segment", x = 0, xend = to, y = 50, yend = 50,
+           linetype = "dashed", colour = "grey55")
+}
+
+firm_canvas <- list(
+  coord_cartesian(xlim = c(-32, at_m + 113), ylim = c(-60, 242), expand = FALSE),
+  theme_void()
+)
+
+ggplot() +
+  annotate("rect", xmin = c(65, at_m + 70), xmax = c(90, at_m + 90),
+           ymin = 0, ymax = 50, fill = payment, alpha = 0.45) +
+  add_fee(at_m + 90) +
+  add_mac_guide(mac_a, 0, 65, across = FALSE) + add_mac_guide(mac_a, 0, 75) +
+  add_mac_guide(mac_m, at_m, 60) + add_mac_guide(mac_m, at_m, 70, across = FALSE) +
+  add_firm(mac_a, 0, "Azul", "bold(MAC[A])", c(0, 65, 75, 90),
+           c("$30" = 28, "f* = $50" = 52, "$180" = 180)) +
+  add_firm(mac_m, at_m, "Madrid", "bold(MAC[M])", c(0, 60, 70, 90),
+           c("$75" = 75, "$225" = 225)) +
+  annotate("text", x = c(73, at_m + 75), y = 76,
+           label = c("Azul's\nfee savings", "Madrid's\nfee savings"),
+           hjust = 0, size = 6.6, lineheight = 0.9, colour = "grey20") +
+  firm_canvas
+```
+
+- Azul and a second firm, Madrid, each emit 90 units. The goal is to cut 45 of the 180 ([Figure&nbsp;5.7]{.fg style="color: #555;"})
+- With a \$50 fee, Azul cuts 25 (\$625) and Madrid cuts 20 (\$500): **\$1,125** in total
+- The same cut with Azul at 75 and Madrid at 60 costs **\$1,350**
+  - The fee is [cost-effective]{.fg style="color: #2780e3;"}: it makes a given cut at the lowest total cost
+
+::: {.notes}
+The functions are MAC = 180 − 2E for Azul and MAC = 225 − 2.5E for Madrid. With Azul at 75 and Madrid at 60, their MACs are \$30 and \$75, so moving some of the cut from Madrid to Azul lowers the total cost. The costs are \$225 for Azul and \$1,125 for Madrid (p. 88, fn 17). That \$1,125 is Madrid's cost alone. The \$1,125 under the fee is the total for both. They're equal by coincidence.
+
+The shaded areas are the fees each one saves by cutting. The part under MAC is what the cuts cost.
+:::
 
 ## Emissions Fees for Negative Externalities
 
-![](images/ros55466_0507.jpg){fig-align="center"}
-
-## Emissions Fees for Negative Externalities
-
-- Canada's [carbon tax]{.fg style="color: #2780e3;"} was an example of an emissions fee
+- Canada's federal [carbon charge]{.fg style="color: #2780e3;"} on fuels was an example of an emissions fee
   - Applied to fossil fuels based on their carbon content
+  - Only in provinces and territories without their own approved system for fuels
   - Incentivized firms and individuals to reduce carbon emissions
-- Additional detail is that it was [revenue-neutral]{.fg style="color: #5cb85c;"}
-  - Most revenues were distributed back to individuals as lump sum payments
-- This has been paused as of 2025 in favour of other approaches
-  - Likely some regulations or subsidies
+- Additional detail is that most revenues were distributed back to households as rebates
+  - The rebate did not depend on how much fuel a household used
+- The consumer charge has been \$0 since April 1, 2025, and a March&nbsp;2026 law repeals it
+  - Industrial carbon pricing continues in most of the country
 
-## {background-color="#f0f4f8"}
+::: {.notes}
+Both the federal consumer charge and BC's consumer carbon tax went to zero on April 1, 2025. Bill C-4 got Royal Assent on March 12, 2026. It repeals the charge in stages: the first repeals count from April 1, 2025, and the last, including the Fuel Charge Regulations, take effect on April 1, 2035 (ss. 39-42). The federal charge ended; it wasn't just paused. It wasn't revenue-neutral: BC's tax was originally presented that way (p. 90).
 
-::: {style="text-align: center; font-size: 1.3em;"}
-**Think About It**
+In 2023–24, in the provinces where the federal charge applied, 90% of the proceeds went to households. The rest went to small businesses, farmers and Indigenous governments. In Yukon and Nunavut, the proceeds went to the territorial governments. The size of the rebate depended on the province and the family, with a rural top-up.
 
-Canada's carbon tax was revenue-neutral, returning most of the revenue to households as rebates. If individuals receive back roughly what they pay in carbon taxes, does the tax still change behaviour? Why or why not?
+Assignment 1 used this: the federal charge and BC's tax ended on the same day, but Quebec's system didn't.
+:::
+
+## iClicker Question {background-color="#f0f4f8"}
+
+The government returns all the revenue from a carbon charge on heating fuel to households. Which rebate keeps the charge's full price incentive to use less&nbsp;fuel?
+
+A\) One that refunds what each household paid in the charge\
+B) One that's bigger for households that use more fuel this year\
+C) One paid as a discount on each litre\
+D) One that gives every household the same amount\
+E) None: returning all the money cancels out the charge
+
+::: {.notes}
+Answer: D. If the rebate doesn't depend on how much fuel a household uses, one more litre still costs the full charge, so the substitution effect is still there. That's true even for a household whose rebate is bigger than the charge it pays.
+
+E is the trap: it looks at all the money a household pays and gets back, when the incentive depends on the cost of *one more* litre. A, B and C all tie the rebate to fuel use, so using more brings a bigger rebate. A cancels the charge on every litre. B and C offset at least part of it.
+
+If asked about the income effect: a rebate does raise income, so a household may buy a bit more fuel than it would with the charge and no rebate. That's an income effect, and it doesn't change the price of a litre. The old federal rebate worked like D in this way: it varied by province, family and rural location, but not with how much fuel a family used.
 :::
 
 ## Tradeable Permits for Negative Externalities
 
-- Another approach to addressing negative externalities is through [tradeable permits (cap-and-trade)]{.fg style="color: #2780e3;"}
+- Another approach to addressing negative externalities is through [tradeable [permits (cap-and-trade)]{style="white-space: nowrap;"}]{.fg style="color: #2780e3;"}
   - Government sets a cap on total emissions allowed
   - Issues permits equal to the cap
   - Firms can buy and sell permits in a market
 - Government can either give away the permits or auction them
-  - In the real world, they are typically auctioned
+  - Both are used in the real world
 
 ## Tradeable Permits for Negative Externalities
 
-- Imagine government wants to cap emissions at 135 units
+- Imagine government wants to cap emissions at 135 units, down from 180
   - Issues 135 permits
   - Each permit allows one unit of emissions
 - Azul is allocated 90 units, Madrid 45 units
-- This initial allocation does not matter
-- In graph on next slide, initially Azul emits 90 units, Madrid 45 units
-- There is an incentive for Azul to sell some of its permits to Madrid
+  - Without trading, Madrid has to cut 45 units, for \$2,531.25
+- This initial allocation does not change emissions after trading, but it does change who pays
+- There is an incentive for Azul to sell some of their permits to Madrid
   - Madrid willing to pay more than Azul's cost to reduce emissions
   - Keep trading until MACs are equalized
 
+::: {.notes}
+Before the cap, both emit 90 units. Madrid's cost without trading is ½ × 45 × 112.50 = 2,531.25. Azul cuts nothing.
+
+Permits are worth money to whoever gets them, so sellers do better than buyers. The government raises revenue only if it sells or auctions them.
+:::
+
+## Tradeable Permits for Negative Externalities {.nostretch}
+
+```{r echo=FALSE, fig.width=10.8, fig.height=4, dpi=200, out.width="1080px", fig.align="center"}
+ggplot() +
+  add_fee(at_m + 70) +
+  add_mac_guide(mac_a, 0, 65, across = FALSE) +
+  add_mac_guide(mac_m, at_m, 45) + add_mac_guide(mac_m, at_m, 70, across = FALSE) +
+  add_firm(mac_a, 0, "Azul", "bold(MAC[A])", c(0, 65, 90),
+           c("f* = $50" = 50, "$180" = 180)) +
+  add_firm(mac_m, at_m, "Madrid", "bold(MAC[M])", c(0, 45, 70, 90),
+           c("$112.50" = 112.5, "$225" = 225)) +
+  firm_canvas
+```
+
+- Before trading, Azul is at 90 (MAC of \$0) and Madrid is at 45 (MAC of \$112.50) ([Figure&nbsp;5.8]{.fg style="color: #555;"})
+- They trade until both MACs equal the \$50 permit price: Azul at 65 and Madrid at 70, for **\$1,125** in&nbsp;total
+
 ## Tradeable Permits for Negative Externalities
 
-![](images/ros55466_0508.jpg){fig-align="center"}
-
-## Tradeable Permits for Negative Externalities
-
-- Cap and trade achieves the [social optimum]{.fg style="color: #5cb85c;"}
+- Cap and trade is [cost-effective]{.fg style="color: #2780e3;"}
   - Total emissions equal to the cap
   - Firms reduce emissions until MACs are equalized
+- It achieves the [social optimum]{.fg style="color: #5cb85c;"} only if the cap is set where MAC = MD
+  - Same for a fee: equal MACs make any cut cost-effective, but not always the right size
 - Note that the emissions reduction is achieved regardless of permit trading
-  - The trades just ensure that reductions are made by firms with the lowest costs
+  - The trades just ensure that reductions are made by firms with the lowest marginal costs
 - Quebec has a cap and trade system in place
   - Linked with California's system
-  - Covers large industrial emitters and fuel distributors
+  - Covers large industry, electricity producers and importers, and fuel distributors
+
+## iClicker Question {background-color="#f0f4f8"}
+
+Two power plants have cut their emissions. Cutting one more tonne would cost \$60 at either plant, and each tonne does \$100 of damage, whichever plant it comes from. Their cuts&nbsp;are:
+
+A\) Both efficient and cost-effective\
+B) Efficient, but not cost-effective\
+C) Cost-effective, but too small in total\
+D) Cost-effective, but too big in total\
+E) Impossible to judge without knowing how much each plant cut
+
+::: {.notes}
+Answer: C. The MACs are equal, so moving some of the cut from one plant to the other wouldn't save anything: it's cost-effective. But one more tonne cut would cost \$60 and prevent \$100 of damage, so the total cut is too small to be efficient.
+
+A is the trap: equal MACs show that this cut is made as cheaply as possible, not that it's the right size. That takes MAC = MD. B mixes up the two terms. D gets the comparison backwards: the cut would be too big if MAC were above \$100. E: what matters is the cost of the next tonne at each plant, not how much each one cut. A cost-effective cut can be split very unevenly.
+:::
 
 ## Regulations and Negative Externalities
 
-- Market approaches like taxes and cap-and-trade allow the firms to figure out how to reduce emissions
+- Market approaches like taxes and cap-and-trade allow the firms to figure out how to&nbsp;reduce&nbsp;emissions
   - Provide flexibility and cost-effectiveness
 - The government can just regulate emissions directly
   - Set limits on emissions for firms
   - Require use of specific technologies
-- Generally, [regulations are less efficient]{.fg style="color: #c7254e;"}
-  - Do not allow firms to find the cheapest way to reduce emissions
+- Generally, [regulations are less cost-effective]{.fg style="color: #c7254e;"}
+  - Required technologies do not allow firms to find the cheapest way to reduce emissions
+  - Limits on each firm do not let the cuts move to the firm that can make them most cheaply
   - Can be more costly overall
 
 ## Subsidies for Positive Externalities
 
 - Negative externalities are more prominent in policy discussions
 - But [positive externalities]{.fg style="color: #5cb85c;"} also create inefficiencies
-  - Too little of the good is produced
-- Key areas with positive externalities
-  - Education
-  - Vaccinations
-  - Research and development
-- Governments often subsidize these activities to encourage more production
-
-## Subsidies for Positive Externalities
-
+  - Too little of the good is produced (e.g., vaccinations, research and development)
 - [Pigouvian subsidies]{.fg style="color: #2780e3;"} can address positive externalities
   - Subsidy equal to the external marginal benefit at the social optimum
-  - This increases private marginal benefit to equal social marginal benefit
+  - At that point, private marginal benefit plus the subsidy equals social marginal benefit
   - Encourages more production to the socially optimal level
-- Main issue with subsidies is that they need to be funded
+- Subsidies need to be funded
   - Requires government revenue from taxes or other sources
   - Can create political challenges
+- Only benefits to *others* that the market doesn't already pay for count
+
+::: {.notes}
+The book's example of the last point: a surgeon does a lot of good, but if their pay reflects the full value of their work, there's no externality (p. 92). Education is similar: a graduate's own higher wage (the return to human capital, Chapter 18) isn't external.
+:::
 
 ## Regulations for Positive Externalities
 
@@ -759,39 +1029,61 @@ Canada's carbon tax was revenue-neutral, returning most of the revenue to househ
 - Typically failure to comply results in penalties
   - Fines
   - Denial of services (e.g., school enrollment)
-- Main issue is balancing [freedom]{.fg style="color: #2780e3;"} versus [public good]{.fg style="color: #2780e3;"}
+- For vaccines, the main issue is balancing [freedom]{.fg style="color: #2780e3;"} versus the [health and safety of&nbsp;others]{.fg style="color: #2780e3;"}
   - Can be controversial in some cases
   - Vaccines are especially contentious in recent years
 
-# Implications for the Income Distribution
-
-## Introduction
-
-- All of the discussion has been about [efficiency]{.fg style="color: #2780e3;"}
-  - How to get to the socially optimal level of production
-- But [equity]{.fg style="color: #2780e3;"} is also important
-  - How are the costs and benefits of externalities distributed across society?
-  - How are the costs and benefits of government interventions distributed?
+# Implications for the Income&nbsp;Distribution
 
 ## Who Benefits?
 
+- All of the discussion has been about [efficiency]{.fg style="color: #2780e3;"}, but [equity]{.fg style="color: #2780e3;"} is also important
 - The costs and benefits of externalities are [not evenly distributed]{.fg style="color: #c7254e;"}
-  - Low income neighbourhoods bear costs of pollution disproportionately
-    - Factories often located nearby; health impacts exacerbate inequalities
-  - They also stand to benefit more from vaccination policies
-    - Less access to healthcare, denser areas increase disease spread risk
+  - Some evidence suggests low-income neighbourhoods are more exposed to air pollution
+  - Factories often located nearby; health impacts exacerbate inequalities
+  - They *may* also benefit more from vaccination policies: crowding increases disease spread risk, but vaccination rates can be lower there too
 - Policies to address externalities should consider these distributional impacts
+
+::: {.notes}
+In a Saskatoon study, measles vaccination coverage was 43.7% in low-income areas and 90.6% in affluent ones (Cushon et al., 2012). So a free program can still favour people who are better off.
+:::
 
 ## Who Bears Costs?
 
 - With a Pigouvian tax, emissions fee, or regulation, it is not as simple as who pays
   - Firms may pass on costs to consumers through higher prices
-  - Workers may face lower wages if firms reduce profits
+  - Workers may lose jobs or face lower wages if firms shrink
   - Subsidies are financed by taxpayers
-- Carbon taxes on their own are [regressive]{.fg style="color: #c7254e;"}
+- Carbon taxes look [regressive]{.fg style="color: #c7254e;"} if we only count spending
   - Low-income households spend a larger share of income on energy
-  - But rebates can offset this effect
+- Counting income too, a study found BC's tax was [progressive]{.fg style="color: #5cb85c;"}, even before the revenue is returned ([Chapter&nbsp;14]{.fg style="color: #555;"})
+  - In its model, wages fall relative to capital income, and are a larger share of income for *higher* income&nbsp;households
+  - We had this backwards in the incidence deck; slide 85 is now corrected
 - It is a difficult empirical question to determine the [incidence]{.fg style="color: #2780e3;"} of these policies
+
+::: {.notes}
+Rebates can offset a regressive effect.
+
+Spending: Grainger and Kolstad (2010) use US data. Income: Beck et al. (2015) use a general equilibrium model of BC's tax at \$30 a tonne (Chapter 14, p. 281). In the model, capital moves between provinces more easily than labour, so wages fall relative to capital income. Income sources matter more than spending in that study. The two studies cover different places, policies and years, so neither one tests the other. This comparison is based on the papers' abstracts and, for Beck et al., Chapter 14.
+
+Slide 85 of the incidence deck used to say the tax was regressive because wages are a bigger share of income for lower-income households. It also said wages fall because labour supply is inelastic. Both are now corrected.
+:::
+
+## iClicker Question {background-color="#f0f4f8"}
+
+In one country, energy takes a bigger share of low-income households' income, and capital provides a bigger share of high-income households' income. A carbon tax raises energy prices and lowers the return to capital, but not wages. Ignoring how the revenue is used, what would a study of spending alone find, and what would adding income sources&nbsp;do?
+
+A\) Regressive; adding income sources makes it less regressive, or even progressive\
+B) Regressive; adding income sources makes it even more regressive\
+C) Regressive; adding income sources changes nothing, because buyers pay the tax\
+D) Progressive; adding income sources makes it even more progressive\
+E) Progressive; adding income sources makes it less progressive, or even regressive
+
+::: {.notes}
+Answer: A. Higher energy prices take a bigger share of low-income households' income, so a study of spending alone finds the tax regressive. The lower return to capital takes a bigger share of high-income households' income, so counting it pushes the result the other way. How far depends on the size of each effect.
+
+C is the trap: it assumes that whoever pays at the till bears the whole tax (statutory vs economic incidence, Ch. 14). B has the capital loss falling mostly on low-income households. D and E start with the wrong result for spending. In the BC study, wages fell relative to capital income. Here, the return to capital falls instead. What matters is which households rely most on the income that falls.
+:::
 
 # Summary
 
@@ -799,22 +1091,21 @@ Canada's carbon tax was revenue-neutral, returning most of the revenue to househ
 
 ::: {.callout-note}
 ## Key Takeaways
-- [Externalities]{.fg style="color: #2780e3;"} are costs or benefits imposed on third parties not involved in a market transaction
+- [Externalities]{.fg style="color: #2780e3;"} are costs or benefits imposed on others that don't work through market prices
 - [Negative externalities]{.fg style="color: #c7254e;"} lead to overproduction, [positive externalities]{.fg style="color: #5cb85c;"} lead to underproduction
 - Private solutions like the [Coase theorem]{.fg style="color: #2780e3;"} can sometimes resolve externalities
 - Public solutions include [Pigouvian taxes]{.fg style="color: #2780e3;"} and subsidies, emissions fees, tradeable permits, and regulations
 :::
 
-
-
 # References
 
-## References
+## References {.smaller}
 
--   Rosen, Harvey S., and Lindsay M. Tedds, and Trevor Tombe, and Jean-Francois Wen, and Tracy Snoddon. Public Finance in Canada. 6th Canadian edition. McGraw-Hill Ryerson, 2023.
-
--   Gruber, Jonathan. Public Finance and Public Policy. 7th edition. Worth Publishers, 2022.
-
--   Bazel, Philip. Marginal Effective Tax Rates for Working Families in Canada. Fraser Institute, 2024.
-
--   Hansen, Jeff, and Devan Mescall, and Graham Purse. "Policy Forum: The Effects of Indexation and Inflation on Tax System Design." Canadian Tax Journal 71, no. 2 (2023): 398-404.
+- Rosen, Harvey S., Lindsay M. Tedds, Trevor Tombe, Jean-François Wen, and Tracy Snoddon. *Public Finance in Canada*. 6th Canadian edition. McGraw Hill, 2023.
+- Beck, Marisa, Nicholas Rivers, Randall Wigle, and Hidemichi Yonezawa. "[Carbon tax and revenue recycling: Impacts on households in British Columbia](https://doi.org/10.1016/j.reseneeco.2015.04.005)." *Resource and Energy Economics* 41, 2015: 40–69.
+- Grainger, Corbett A., and Charles D. Kolstad. "[Who Pays a Price on Carbon?](https://www.nber.org/papers/w15239)" *Environmental and Resource Economics* 46(3), 2010: 359–376. NBER Working Paper 15239, 2009.
+- Department of Finance Canada. [Removing the consumer carbon price](https://www.canada.ca/en/department-finance/news/2025/03/removing-the-consumer-carbon-price-effective-april-1-2025.html) (March 2025); [Bill C-4 receives Royal Assent](https://www.canada.ca/en/department-finance/news/2026/03/legislation-to-make-life-more-affordable-receives-royal-assent.html) (March 2026); [Bill C-4](https://www.parl.ca/DocumentViewer/en/45-1/bill/C-4/royal-assent), ss.&nbsp;14-42.
+- Environment and Climate Change Canada. [Greenhouse Gas Pollution Pricing Act report for 2023](https://www.canada.ca/en/environment-climate-change/services/climate-change/pricing-pollution-how-it-will-work/greenhouse-gas-annual-report-2023.html); [carbon pricing for industry](https://www.canada.ca/en/environment-climate-change/services/climate-change/pricing-pollution-how-it-will-work/putting-price-on-carbon-pollution/industry.html).
+- Government of British Columbia. [News release on ending the consumer carbon tax](https://news.gov.bc.ca/32174), March 31, 2025. Government of Quebec. [The carbon market](https://www.environnement.gouv.qc.ca/changementsclimatiques/marche-carbone_en.asp).
+- Moffatt, Mike. "[David Suzuki needs an economics refresher course](https://www.theglobeandmail.com/report-on-business/economy/economy-lab/david-suzuki-needs-an-economics-refresher-course/article4602350/)." *The Globe and Mail*, October 10, 2012.
+- Cushon et al. (2012) is as reported in Rosen et al. (2023), Chapter 5. Parry and Oates (2000) is from Chapter&nbsp;15.
