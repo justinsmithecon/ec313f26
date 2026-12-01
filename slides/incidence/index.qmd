@@ -1034,9 +1034,9 @@ Answer: A. The ATR is 0% at \$20,000 and rises toward 20% as income grows, so by
   - Use a Computable General Equilibrium (CGE) model
   - A fancy model with many equations you need a computer to solve
 - Find that a carbon tax
-  - Lowers wages relative to capital income because labour supply is [inelastic]{.fg style="color: #c7254e;"}
+  - Lowers wages relative to capital income because capital moves between provinces more easily than labour
   - Labour bears more of the burden than capital
-  - Tax is [regressive]{.fg style="color: #c7254e;"} because wages are a higher share of income for lower income households
+  - Tax is [progressive]{.fg style="color: #2780e3;"}, even before the revenue is returned, because wages are a higher share of income for higher income households
 
 # Summary
 

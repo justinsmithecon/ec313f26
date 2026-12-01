@@ -1166,7 +1166,7 @@
     "href": "slides/incidence/index.html#general-equilibrium-1",
     "title": "EC313 - Taxation",
     "section": "General Equilibrium",
-    "text": "General Equilibrium\n\nEvidence on the general equilibrium incidence of taxes is more limited\n\nAnalysis is more difficult\n\nCanadian researchers have looked at the tax incidence of the carbon tax in BC\n\nUse a Computable General Equilibrium (CGE) model\nA fancy model with many equations you need a computer to solve\n\nFind that a carbon tax\n\nLowers wages relative to capital income because labour supply is inelastic\nLabour bears more of the burden than capital\nTax is regressive because wages are a higher share of income for lower income households"
+    "text": "General Equilibrium\n\nEvidence on the general equilibrium incidence of taxes is more limited\n\nAnalysis is more difficult\n\nCanadian researchers have looked at the tax incidence of the carbon tax in BC\n\nUse a Computable General Equilibrium (CGE) model\nA fancy model with many equations you need a computer to solve\n\nFind that a carbon tax\n\nLowers wages relative to capital income because capital moves between provinces more easily than labour\nLabour bears more of the burden than capital\nTax is progressive, even before the revenue is returned, because wages are a higher share of income for higher income households"
   },
   {
     "objectID": "slides/incidence/index.html#summary-2",
