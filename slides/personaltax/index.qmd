@@ -154,14 +154,16 @@ Step 4 applies the rate schedule to taxable income. Step 5 subtracts the nonrefu
 
 # The Haig-Simons Definition of Income
 
-## Haig-Simons Income
+## Haig-Simons Income {.smaller}
 
 ::: {.callout-important}
 ## Haig-Simons (H-S) Definition of Income
-The money value of the net increase in a person's power to consume during a period: consumption plus the change in net worth
+The money value of the net increase in a person's power to consume during a period: consumption plus the change in net worth (net wealth)
 :::
 
 - Includes all potential consumption, spent or saved, in any form
+  - Earn \$50,000, spend \$42,000 and save \$8,000: income = \$42,000 + \$8,000 = \$50,000
+  - Moving money you already had into savings adds nothing
   - Employer pension contributions and insurance
   - [Transfer payments]{.fg style="color: #555;"}: CPP/QPP benefits, EI, workers' compensation, social assistance
   - [Capital gains and losses]{.fg style="color: #555;"}: whether or not the asset is sold
