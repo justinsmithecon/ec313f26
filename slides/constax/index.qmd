@@ -431,6 +431,26 @@ Tait (1988) is sceptical that the invoice system enforces itself (fn 11). There'
 The credits aren't free: they add compliance work, especially for small firms. More on that under Improving the GST.
 :::
 
+## Why the GST Taxes Consumption, Not Income
+
+- Value added equals all income: wages, interest, rent and&nbsp;profit
+- A [consumption-type VAT]{.fg style="color: #2780e3;"} like the GST subtracts investment goods from value&nbsp;added
+- Saving pays for those investment goods, so income that's saved isn't&nbsp;taxed
+- That leaves only&nbsp;consumption
+
+::: {.callout-note}
+## What the GST Taxes
+Value added (income) − investment goods (saving) = **consumption**
+:::
+
+::: {.notes}
+Interest is part of value added, just like wages. Where income comes from doesn't matter, only whether it's saved or consumed. Saved income is taxed later, when it's spent on consumption.
+
+The bread example on slide 18 has no investment goods, so value added, income and consumption are all \$1,000.
+
+This is for the economy as a whole. Saving equals investment here because we're leaving out government and trade.
+:::
+
 ## Implementation Issues: The Rate Structure
 
 - Zero-rated (taxed at 0%): basic groceries, prescription drugs, medical devices, feminine hygiene products, and exports
