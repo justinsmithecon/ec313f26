@@ -1054,24 +1054,25 @@ In a Saskatoon study, measles vaccination coverage was 43.7% in low-income areas
   - Firms may pass on costs to consumers through higher prices
   - Workers may lose jobs or face lower wages if firms shrink
   - Subsidies are financed by taxpayers
-- Carbon taxes look [regressive]{.fg style="color: #c7254e;"} if we only count spending
+- Carbon taxes look [regressive]{.fg style="color: #c7254e;"} if we only count higher prices
   - Low-income households spend a larger share of income on energy
 - Counting income too, a study found BC's tax was [progressive]{.fg style="color: #5cb85c;"}, even before the revenue is returned ([Chapter&nbsp;14]{.fg style="color: #555;"})
-  - In its model, wages fall relative to capital income, and are a larger share of income for *higher* income&nbsp;households
+  - Some of the tax is passed on to workers as lower wages
+  - Wages are a smaller share of income for the poor, so the rich lose a larger&nbsp;share
   - We had this backwards in the incidence deck; slide 85 is now corrected
 - It is a difficult empirical question to determine the [incidence]{.fg style="color: #2780e3;"} of these policies
 
 ::: {.notes}
 Rebates can offset a regressive effect.
 
-Spending: Grainger and Kolstad (2010) use US data. Income: Beck et al. (2015) use a general equilibrium model of BC's tax at \$30 a tonne (Chapter 14, p. 281). In the model, capital moves between provinces more easily than labour, so wages fall relative to capital income. Income sources matter more than spending in that study. The two studies cover different places, policies and years, so neither one tests the other. This comparison is based on the papers' abstracts and, for Beck et al., Chapter 14.
+Spending: Grainger and Kolstad (2010) use US data. Income: Beck et al. (2015) use a general equilibrium model of BC's tax at \$30 a tonne (Chapter 14, p. 281). In the model, capital moves between provinces more easily than labour, so wages fall relative to capital income. Income sources matter more than spending in that study. Wages are a smaller share of income for low-income households because they get more of their income from government transfers, such as public pensions, which don't fall when wages do. The two studies cover different places, policies and years, so neither one tests the other. This comparison is based on the papers' abstracts and, for Beck et al., Chapter 14.
 
 Slide 85 of the incidence deck used to say the tax was regressive because wages are a bigger share of income for lower-income households. It also said wages fall because labour supply is inelastic. Both are now corrected.
 :::
 
 ## iClicker Question {background-color="#f0f4f8"}
 
-In one country, energy takes a bigger share of low-income households' income, and capital provides a bigger share of high-income households' income. A carbon tax raises energy prices and lowers the return to capital, but not wages. Ignoring how the revenue is used, what would a study of spending alone find, and what would adding income sources&nbsp;do?
+A province brings in a carbon tax. Energy takes a bigger share of low-income households' income. Capital can move to other provinces easily, but workers can't, and low-income households get more of their income from government transfers. Ignoring how the revenue is used, what would a study of spending alone find, and what would adding income sources&nbsp;do?
 
 A\) Regressive; adding income sources makes it less regressive, or even progressive\
 B) Regressive; adding income sources makes it even more regressive\
@@ -1080,9 +1081,9 @@ D) Progressive; adding income sources makes it even more progressive\
 E) Progressive; adding income sources makes it less progressive, or even regressive
 
 ::: {.notes}
-Answer: A. Higher energy prices take a bigger share of low-income households' income, so a study of spending alone finds the tax regressive. The lower return to capital takes a bigger share of high-income households' income, so counting it pushes the result the other way. How far depends on the size of each effect.
+Answer: A. Higher energy prices take a bigger share of low-income households' income, so a study of spending alone finds the tax regressive. Capital can leave and workers can't, so some of the tax is passed on to workers as lower wages. Low-income households rely more on transfers, so wages are a smaller share of their income, and the fall in wages takes a bigger share of higher-income households' income. Counting it pushes the result the other way. How far depends on the size of each effect. In the BC study on the previous slide, it was enough to make the tax progressive.
 
-C is the trap: it assumes that whoever pays at the till bears the whole tax (statutory vs economic incidence, Ch. 14). B has the capital loss falling mostly on low-income households. D and E start with the wrong result for spending. In the BC study, wages fell relative to capital income. Here, the return to capital falls instead. What matters is which households rely most on the income that falls.
+C is the trap: it assumes that whoever pays at the till bears the whole tax (statutory vs economic incidence, Ch. 14). B treats low-income households as the ones who rely most on wages. D and E start with the wrong result for spending. What matters is which households rely most on the income that falls.
 :::
 
 # Summary
