@@ -11,7 +11,7 @@ format:
     fontsize: 10.5pt
 ---
 
-These questions are written in the style of the short-answer section of the midterm, where each part is worth 5 marks. We work through the answers in class, so solutions are not posted.
+We work through the answers in class, so solutions are not posted.
 
 ## Question 1
 

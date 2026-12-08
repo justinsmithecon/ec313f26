@@ -1,0 +1,38 @@
+---
+title: "Consumption Taxes: Practice Questions"
+subtitle: "{{< var course.number >}} Public Economics: Taxation, {{< var course.semester >}}"
+format:
+  typst:
+    papersize: us-letter
+    margin:
+      x: 2.2cm
+      y: 2.4cm
+    mainfont: "Avenir Next"
+    fontsize: 10.5pt
+---
+
+Answers are posted on the course website.
+
+## Question 1
+
+Ottawa is considering a permanent end to the GST on children's clothing. It could make children's clothing zero-rated or exempt.
+
+a) Explain the difference between zero-rating and exempting children's clothing. Which option lowers the price families pay by more, and which would clothing stores prefer? Explain.
+
+b) Supporters say removing the GST from children's clothing would make the tax system fairer. Evaluate this argument. Would a refundable tax credit be a better way to help low-income families? Explain.
+
+## Question 2
+
+Amara and Bea each earn the same income this year and nothing in retirement. Amara spends almost all of hers now; Bea saves half of hers for retirement. The government is considering replacing its income tax with a consumption tax that raises the same revenue.
+
+a) Using a two-period graph of present and future consumption, explain how each tax affects the price of present consumption in terms of future consumption. Which tax distorts Bea's choice of when to consume? Does the consumption tax leave every choice undistorted?
+
+b) Compare the present value of the tax Amara and Bea pay over their lives under each tax. Which tax treats them equally? Some argue that taxing Bea's interest is double taxation: explain this argument and the response to it.
+
+## Question 3
+
+For each of the following, state whether it is true or false, and provide an explanation (all marks come from the explanation).
+
+a) Because the value added that the GST taxes is the sum of wages, interest, rent and profits, the GST is really a tax on income.
+
+b) A retail sales tax that also applies to business purchases has the same effects as a value-added tax with the same rate.

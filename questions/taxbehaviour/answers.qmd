@@ -1,0 +1,143 @@
+---
+title: "Personal Taxation and Behaviour: Answers"
+subtitle: "{{< var course.number >}} Public Economics: Taxation, {{< var course.semester >}}"
+format:
+  typst:
+    papersize: us-letter
+    margin:
+      x: 2.2cm
+      y: 2.4cm
+    mainfont: "Avenir Next"
+    fontsize: 10.5pt
+---
+
+```{r}
+#| include: false
+library(ggplot2)
+library(patchwork)
+knitr::opts_chunk$set(echo = FALSE, warning = FALSE, message = FALSE,
+                      fig.align = "center", dpi = 300)
+
+# Graphs are sketches, not drawn to scale. Indifference curves come from
+# Cobb-Douglas utility: on a line Y = m - pL, the best point is L = a*m/p.
+graph_theme <- theme_classic(base_size = 10) +
+  theme(axis.ticks = element_blank(),
+        axis.text = element_text(colour = "black", size = 10),
+        plot.title = element_text(size = 10, hjust = 0.5))
+ic <- function(L0, Y0, a, from, to) {
+  L <- seq(from, to, length.out = 200)
+  data.frame(L = L, Y = Y0 * (L0 / L)^(a / (1 - a)))
+}
+```
+
+## Question 1
+
+A country taxes all earnings at a flat 25%. It adds a second bracket: earnings above \$200,000 are now taxed at 40%. Each person has $T$ hours to divide between work and leisure, earns a wage $w$, and has no non-labour income.
+
+a) Using an income-leisure graph, draw the budget constraint before and after the change. Show how the change affects someone who earned \$100,000 before it, and someone who earned \$400,000. Identify the substitution and income effects where there are any.
+
+```{r}
+#| fig-width: 6.6
+#| fig-height: 2.9
+# Leisure runs from 0 to T = 10. Before: Y = 10 - L. After: the same line
+# for L >= 7 (earnings up to $200,000), then Y = 6.5 - 0.5L.
+budget <- list(
+  annotate("segment", x = 0, xend = 7, y = 10, yend = 3, linetype = "dashed", colour = "grey40"),
+  annotate("segment", x = 0, xend = 7, y = 6.5, yend = 3, linewidth = 0.7),
+  annotate("segment", x = 7, xend = 10, y = 3, yend = 0, linewidth = 0.7),
+  annotate("text", x = 6.9, y = 2.4, label = "kink", hjust = 1, size = 3.2),
+  scale_x_continuous(breaks = 10, labels = "T", limits = c(0, 10.6), expand = c(0, 0)),
+  scale_y_continuous(breaks = NULL, limits = c(0, 11), expand = c(0, 0)),
+  labs(x = "Leisure (hours)", y = "After-tax income"),
+  graph_theme
+)
+dot <- function(x, y, lab, h = -0.7, v = -0.5) {
+  list(annotate("point", x = x, y = y, size = 1.6),
+       annotate("text", x = x, y = y, label = lab, hjust = h, vjust = v, size = 3.4))
+}
+
+# $100,000 earner: a = 0.85 puts them at L = 8.5 on the old line
+left <- ggplot() + budget +
+  annotate("text", x = 0.3, y = 10.4, label = "before", hjust = 0, size = 3.2, colour = "grey30") +
+  annotate("text", x = 0.3, y = 5.5, label = "after", hjust = 0, size = 3.2) +
+  geom_line(data = ic(8.5, 1.5, 0.85, 6.6, 10.4), aes(L, Y), colour = "grey50") +
+  dot(8.5, 1.5, "a") +
+  labs(title = "Earned $100,000")
+
+# $400,000 earner: a = 0.35 puts them at L = 3.5 on the old line (point a).
+# After: c is the best point on Y = 6.5 - 0.5L. The dotted line has slope
+# -0.5 and income 10 * 0.5^0.35, so it is tangent to the old curve at b.
+mc <- 10 * 0.5^0.35
+right <- ggplot() + budget +
+  annotate("segment", x = 1, xend = 9.5, y = mc - 0.5, yend = mc - 0.5 * 9.5, linetype = "dotted") +
+  geom_line(data = ic(3.5, 6.5, 0.35, 1.5, 9.5), aes(L, Y), colour = "grey50") +
+  geom_line(data = ic(0.35 * 6.5 / 0.5, 0.65 * 6.5, 0.35, 1.5, 9.5), aes(L, Y), colour = "grey50") +
+  dot(3.5, 6.5, "a") + dot(0.35 * mc / 0.5, 0.65 * mc, "b") +
+  dot(0.35 * 6.5 / 0.5, 0.65 * 6.5, "c", h = 1.5, v = 1.4) +
+  labs(title = "Earned $400,000")
+
+left + right
+```
+
+> Before the change, the budget constraint is a straight line that starts at $T$ hours of leisure and no income, with a slope of $-0.75w$, since each hour of work adds $0.75w$ to after-tax income. After the change, the line is the same until earnings reach \$200,000. There it has a kink, and beyond the kink it is flatter, with a slope of $-0.60w$. Only the part of the line past the kink moves down. In the graph, the dashed line is the old budget constraint past the kink. (The graph isn't drawn to scale.)
+>
+> The person who earned \$100,000 is at point a in the left panel, on the part of the line that hasn't changed. Their old choice is still available, and the only options taken away are ones they didn't choose before, so they stay at a and work the same hours. There is no substitution or income effect for them.
+>
+> The person who earned \$400,000 starts at point a in the right panel and ends up at c, on the new, flatter part of the line. The dotted line has the new slope and is tangent to their old indifference curve at b. The move from a to b is the substitution effect: an hour of leisure now costs them only $0.60w$ of income instead of $0.75w$, so they take more leisure and work less. The move from b to c is the income effect: they are poorer, so if leisure is a normal good they take less leisure and work more. In the graph the substitution effect is bigger, so they work less overall, but the income effect could be the bigger one, and then they would work more. If the substitution effect is strong enough, they could end up at the kink, earning exactly \$200,000.
+
+b) The finance ministry estimates the new revenue by applying the extra 15 percentage points to the earnings above \$200,000 that people reported last year. Explain why the bracket is likely to raise less than this, even if top earners' hours barely change. Could raising the top rate further ever lower revenue? Explain.
+
+> The ministry's estimate is static: it assumes that reported income above \$200,000 stays the same. But the tax base shrinks when the rate goes up, and hours of work are only one of the ways it can shrink. Top earners can take more of their pay in forms that aren't taxed, contribute more to RRSPs and claim other deductions, move income into years when rates are lower, report income in another province or country, or evade. The elasticity of taxable income measures all of these responses together, and it is likely to be large for high earners, who have the most room to change how and when they are paid. Here the share of each extra dollar that top earners keep falls from 75 cents to 60 cents, a 20% drop, so even a fairly small elasticity means a noticeable fall in taxable income. Income that leaves the base also stops paying the old 25%, so that revenue is lost as well.
+>
+> Yes. Revenue is the rate times the base. A higher rate collects more on the income that stays in the base, but the base gets smaller. Past the top of the Laffer curve, the base shrinks by more than the rate rises, so raising the rate lowers revenue. The more easily the base responds, the lower the rate at which this happens. The rate that raises the most revenue isn't necessarily the best rate, though. Choosing the top rate also means weighing equity against excess burden, and the best rate is never above the one that maximizes revenue.
+
+## Question 2
+
+A country taxes interest income at 40%, and interest paid on loans is not deductible. To encourage saving, it stops taxing interest income. Mira earns $I_0$ now and $I_1$ later, and the interest rate is $r$.
+
+a) Using a two-period graph of present and future consumption, show how the change affects Mira's budget constraint. Explain why the effect on her saving is ambiguous if she was saving before the change, and why the change has no effect on her if she was borrowing.
+
+```{r}
+#| fig-width: 3.4
+#| fig-height: 2.5
+# Sketch with I0 = 6, I1 = 3 and r = 1. Saving side: slope -1.6 before,
+# -2 after. Borrowing side: slope -2 throughout.
+ggplot() +
+  annotate("segment", x = 0, xend = 6, y = 3 + 1.6 * 6, yend = 3, linetype = "dashed", colour = "grey40") +
+  annotate("segment", x = 0, xend = 6, y = 3 + 2 * 6, yend = 3, linewidth = 0.7) +
+  annotate("segment", x = 6, xend = 7.5, y = 3, yend = 0, linewidth = 0.7) +
+  annotate("segment", x = c(6, 0), xend = c(6, 6), y = c(0, 3), yend = c(3, 3),
+           linetype = "dotted", colour = "grey50") +
+  annotate("point", x = 6, y = 3, size = 1.6) +
+  annotate("text", x = 6.15, y = 3.4, label = "E", hjust = 0, size = 3.4) +
+  annotate("text", x = 0.25, y = 15.6, label = "after", hjust = 0, size = 3.2) +
+  annotate("text", x = 0.25, y = 8.9, label = "before", hjust = 0, size = 3.2, colour = "grey30") +
+  scale_x_continuous(breaks = 6, labels = expression(I[0]), limits = c(0, 9), expand = c(0, 0)) +
+  scale_y_continuous(breaks = 3, labels = expression(I[1]), limits = c(0, 16.5), expand = c(0, 0)) +
+  labs(x = "Present consumption", y = "Future consumption") +
+  graph_theme
+```
+
+> Before the change, the budget constraint has a kink at Mira's endowment point $(I_0, I_1)$. To the left of the kink, where she saves, the slope is $-(1 + 0.6r)$, because she keeps 60% of the interest she earns. To the right, where she borrows, the slope is $-(1 + r)$, because she can't deduct the interest she pays. When the tax on interest is removed, the saving part of the line pivots around the endowment point and gets steeper, with a slope of $-(1 + r)$. The whole line is now straight. The borrowing part doesn't move. In the graph, E is the endowment point and the dashed line is the saving part of the line before the change.
+>
+> If Mira was saving, a dollar of consumption today now costs her $1 + r$ dollars of future consumption instead of $1 + 0.6r$. Because present consumption is more expensive, the substitution effect makes her consume less now and save more. But the higher return also makes a saver better off, and if present consumption is a normal good, the income effect makes her consume more now and save less. Theory can't tell us which effect is bigger, so her saving could rise or fall. (Her future consumption rises either way.) Someone saving toward a fixed target, like a down payment, is the clearest case where saving falls, since the higher return lets them reach the target with less saving.
+>
+> If Mira was borrowing, her choice was a tangency on the borrowing part of the line, which has a slope of $-(1 + r)$. The new budget line is that same line extended to the left, so her indifference curve still touches it only at her old choice. She doesn't change anything.
+
+b) Canada instead shelters interest only up to a limit, inside RRSPs and TFSAs. Explain why raising those limits could raise total (private plus government) saving by less than the extra contributions, or even lower it.
+
+> A contribution to an RRSP or TFSA can come from three places. Someone can cut their consumption to make it, which is new saving. They can move saving they already had from an ordinary account into the plan, which isn't new saving. Or, with an RRSP, the deduction lowers their tax, and if they put the refund into the plan, their private saving goes up, but the government collects less revenue, so government saving falls by the same amount. Only the first adds to total saving.
+>
+> Raising the limits only matters to people who were already contributing the old maximum. Many of them save more than the limit anyway, so they can use the extra room just by moving money they had already saved. Their private saving doesn't change, but the government collects less tax, so government saving falls and total saving falls with it. With an RRSP the revenue is lost right away through the deduction. With a TFSA it is lost later, as the returns grow untaxed, but the result is the same. For people who were at the old limit and saving nothing beyond it, a higher limit raises the after-tax return on their next dollar of saving, which has the same ambiguous effect as in part (a).
+
+## Question 3
+
+For each of the following, state whether it is true or false, and provide an explanation (all marks come from the explanation).
+
+a) Because owner-occupiers pay no rent, there is no income from owner-occupied housing for the tax system to miss.
+
+> False. Someone who owns the home they live in gets a return on it in kind: the rent they would otherwise have to pay, called imputed rent. It adds to their ability to consume just as cash income would, so it is income under the Haig-Simons definition. Canada doesn't tax imputed rent, and it doesn't tax capital gains on a principal residence either, while the returns on stocks and bonds are taxed. That means a home can earn a lower pre-tax return than other investments and still leave its owner as well off after tax. With a 40% tax rate, a home that returns 10% matches another investment that earns 16.67% before tax. So the tax system pulls saving into housing even when other investments are more productive, and it gives up revenue on the income it misses.
+
+b) A higher tax rate on investment returns will lead investors to hold less of their wealth in risky assets.
+
+> False, at least as a general statement. Suppose losses can be fully deducted against other income. Then the tax takes a share $t$ of every gain but also gives back a share $t$ of every loss, so the government shares the risk like a silent partner. The tax lowers the expected return on the risky asset, which makes it less attractive, but it also lowers the risk the investor bears, which makes it more attractive. The overall effect is ambiguous. If the safe asset pays no return, an investor can get back exactly the same outcomes as before the tax by holding more of the risky asset. If losses can't be fully deducted, the tax lowers the return without sharing the losses, and then risky assets probably do become less attractive.

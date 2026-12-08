@@ -1,0 +1,98 @@
+---
+title: "Consumption Taxes: Answers"
+subtitle: "{{< var course.number >}} Public Economics: Taxation, {{< var course.semester >}}"
+format:
+  typst:
+    papersize: us-letter
+    margin:
+      x: 2.2cm
+      y: 2.4cm
+    mainfont: "Avenir Next"
+    fontsize: 10.5pt
+---
+
+```{r}
+#| include: false
+library(ggplot2)
+library(patchwork)
+knitr::opts_chunk$set(echo = FALSE, warning = FALSE, message = FALSE,
+                      fig.align = "center", dpi = 300)
+
+graph_theme <- theme_classic(base_size = 10) +
+  theme(axis.ticks = element_blank(),
+        axis.text = element_text(colour = "black", size = 10),
+        plot.title = element_text(size = 10, hjust = 0.5))
+```
+
+## Question 1
+
+Ottawa is considering a permanent end to the GST on children's clothing. It could make children's clothing zero-rated or exempt.
+
+a) Explain the difference between zero-rating and exempting children's clothing. Which option lowers the price families pay by more, and which would clothing stores prefer? Explain.
+
+> A zero-rated good is taxed at a rate of 0%. The store charges no GST on children's clothing, but it can still claim input tax credits for the GST it paid to its suppliers. No GST is left anywhere in the price, so the whole tax comes off.
+>
+> If children's clothing is exempt, the store charges no GST on it, but it can't claim credits for the GST it paid on the clothing it bought or on its other inputs. That tax becomes part of the store's costs, like rent, and stays in the price. Only the tax on the store's own value added comes off.
+>
+> So zero-rating lowers the price by more. Stores would also prefer zero-rating, since with an exemption they have to either raise their prices or absorb the tax they can't claim back. How much of either cut actually reaches families depends on the elasticities of supply and demand, as with any tax change.
+
+b) Supporters say removing the GST from children's clothing would make the tax system fairer. Evaluate this argument. Would a refundable tax credit be a better way to help low-income families? Explain.
+
+> The argument is weak. Every family that buys children's clothing gets the tax cut, including high-income families, who spend more on clothing and so get more of the benefit. Much of the revenue cost goes to families who don't need help. Taking an item out of the base also means the rate on everything else has to be higher to raise the same revenue, and it creates a new line to draw (which sizes count as children's?), which adds to compliance costs. In theory, if the income tax is set optimally and leisure is separable from other goods, taxing goods at different rates can't do better than taxing them all at the same rate (Atkinson and Stiglitz), so equity is better handled through the income tax. If the income tax falls short of that, a lower rate on necessities can be defended on equity grounds, but children's clothing is a poorly targeted way to do it.
+>
+> A refundable tax credit is a better tool. It can be aimed at low-income families, phased out as income rises, and paid to people who owe no income tax. That was the case for the GST credit when the GST was introduced, and the credit (now the Canada Groceries and Essentials Benefit) still does that job.
+
+## Question 2
+
+Amara and Bea each earn the same income this year and nothing in retirement. Amara spends almost all of hers now; Bea saves half of hers for retirement. The government is considering replacing its income tax with a consumption tax that raises the same revenue.
+
+a) Using a two-period graph of present and future consumption, explain how each tax affects the price of present consumption in terms of future consumption. Which tax distorts Bea's choice of when to consume? Does the consumption tax leave every choice undistorted?
+
+```{r}
+#| fig-width: 4
+#| fig-height: 3.2
+# Sketch: Bea earns I = 10, r = 1, income tax t = 0.4, and she consumes half
+# of her after-tax income now (point a). The consumption tax line has slope
+# -(1 + r) and passes through a, so it takes the same present value of tax.
+ggplot() +
+  annotate("segment", x = 3.25, xend = 10, y = 13.5, yend = 0, colour = "grey55") +
+  annotate("segment", x = 0, xend = 6, y = 6 * 1.6, yend = 0, linewidth = 0.7) +
+  annotate("segment", x = 0, xend = 5.4, y = 10.8, yend = 0, linetype = "dashed", linewidth = 0.6) +
+  geom_line(data = data.frame(c0 = seq(1.4, 8, length.out = 200)),
+            aes(c0, 14.4 / c0), colour = "grey50") +
+  annotate("point", x = 3, y = 4.8, size = 1.6) +
+  annotate("text", x = 3, y = 4.8, label = "a", hjust = -0.7, vjust = -0.5, size = 3.4) +
+  annotate("text", x = 6.3, y = 8.2, label = "no tax", hjust = 0, size = 3.2, colour = "grey30") +
+  annotate("text", x = 6.15, y = 0.6, label = "income tax", hjust = 0, size = 3.2) +
+  annotate("text", x = 0.2, y = 11.5, label = "consumption tax", hjust = 0, size = 3.2) +
+  scale_x_continuous(breaks = 10, labels = "I", limits = c(0, 11), expand = c(0, 0)) +
+  scale_y_continuous(breaks = NULL, limits = c(0, 13.8), expand = c(0, 0)) +
+  labs(x = "Present consumption", y = "Future consumption") +
+  graph_theme
+```
+
+> Without taxes, a dollar of consumption today costs $1 + r$ dollars of consumption in retirement, which is the slope of the budget line. The income tax shifts the line in, because earnings are taxed, and also makes it flatter, because Bea keeps only $(1 - t)r$ of each dollar of interest. Present consumption now costs only $1 + (1 - t)r$ in future consumption. The gap between the market return and the return Bea gets pushes her toward consuming now (the substitution effect). That is an excess burden even if her saving doesn't end up falling, since the income effect can offset the substitution effect. Amara saves almost nothing, so the tax on interest hardly matters to her.
+>
+> A consumption tax at the same rate in both periods shifts the line in without changing its slope. The price of present consumption stays at $1 + r$, so the consumption tax doesn't distort Bea's choice of when to consume. In the graph (not drawn to scale), the consumption tax takes the same present value of tax from Bea as the income tax, so its line (dashed) passes through a, her choice under the income tax. It is steeper than the income tax line at a, so she can do better than a. That gain is the excess burden of the income tax.
+>
+> It doesn't leave every choice undistorted, though. A consumption tax lowers what an hour of work can buy, just like a tax on wages (a 25% sales tax works like a 20% wage tax), so it distorts the choice between work and leisure. The income tax distorts that choice too. Since the consumption tax may need a higher rate to raise the same revenue, which of the two taxes has the smaller excess burden is an empirical question.
+
+b) Compare the present value of the tax Amara and Bea pay over their lives under each tax. Which tax treats them equally? Some argue that taxing Bea's interest is double taxation: explain this argument and the response to it.
+
+> Under a consumption tax, the present value of the tax someone pays doesn't depend on when they consume. Bea's saving earns interest, so she has more to spend in retirement, but the tax on that spending, discounted back to today, is the same as the tax she would have paid by spending the money now. Since Amara and Bea have the same lifetime income, they pay the same tax in present value. The consumption tax treats them equally over their lifetimes.
+>
+> Under the income tax, they pay the same tax on their earnings, but Bea also pays tax on her interest, so she pays more in present value just because she chose to save. This is the Homer and Marge example from class: with a 50% income tax, Marge pays 51.11 in present value and Homer pays 50, but under the consumption tax they both pay 50.
+>
+> The double taxation argument is that the dollars Bea saved were taxed when she earned them, and then the interest they earn is taxed again, so the income tax taxes future consumption more heavily than present consumption. The response is that interest is new income. It adds to her ability to consume just as wages do, so an income tax should tax it. Which side is right depends on what ability to pay means. If it is the ability to consume, that points to taxing income. If people should be taxed on what they take out of the economy rather than what they put in, that points to taxing consumption. This is a value judgment.
+
+## Question 3
+
+For each of the following, state whether it is true or false, and provide an explanation (all marks come from the explanation).
+
+a) Because the value added that the GST taxes is the sum of wages, interest, rent and profits, the GST is really a tax on income.
+
+> False. Value added does equal the sum of wages, interest, rent and profits, so a tax on all value added would be a tax on income. But the GST is a consumption-type VAT. A business gets an immediate credit for the GST it pays on investment goods such as machinery and buildings, so it effectively deducts their full cost. The base is then value added minus investment. For the economy as a whole, value added is income and investment equals saving, so the base is income minus saving, which is consumption. Income that is saved isn't taxed until it is spent. A VAT that gave no credit for investment goods, or allowed only a deduction for depreciation, would tax income.
+
+b) A retail sales tax that also applies to business purchases has the same effects as a value-added tax with the same rate.
+
+> False. A retail sales tax and a VAT with the same rate have the same effects only if they have the same base, which means the RST has to fall only on sales to final consumers. If the RST also applies to business purchases, inputs are taxed, and then the goods made with them are taxed again when they are sold. This is tax cascading. The tax built into the final price depends on how many taxed stages a good goes through, so effective tax rates differ across goods. Taxing investment goods raises the cost of capital and discourages investment, and exports carry the tax paid on their inputs. A VAT avoids these problems because businesses get credits for the tax on their inputs, so only final consumption is taxed. BC, Saskatchewan and Manitoba still have retail sales taxes that apply to many business inputs.

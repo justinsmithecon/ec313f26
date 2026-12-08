@@ -20,7 +20,6 @@ The slides are embedded in this page, and you can scroll through them with the a
 
 </div>
 
+## Practice Questions
 
-
-
-
+Practice short-answer questions for this topic are <a href="/questions/constax/index.pdf" target="_blank">here</a>, and the answers are <a href="/questions/constax/answers.pdf" target="_blank">here</a>. Try the questions on your own before looking at the answers.

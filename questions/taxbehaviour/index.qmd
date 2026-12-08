@@ -1,0 +1,38 @@
+---
+title: "Personal Taxation and Behaviour: Practice Questions"
+subtitle: "{{< var course.number >}} Public Economics: Taxation, {{< var course.semester >}}"
+format:
+  typst:
+    papersize: us-letter
+    margin:
+      x: 2.2cm
+      y: 2.4cm
+    mainfont: "Avenir Next"
+    fontsize: 10.5pt
+---
+
+Answers are posted on the course website.
+
+## Question 1
+
+A country taxes all earnings at a flat 25%. It adds a second bracket: earnings above \$200,000 are now taxed at 40%. Each person has $T$ hours to divide between work and leisure, earns a wage $w$, and has no non-labour income.
+
+a) Using an income-leisure graph, draw the budget constraint before and after the change. Show how the change affects someone who earned \$100,000 before it, and someone who earned \$400,000. Identify the substitution and income effects where there are any.
+
+b) The finance ministry estimates the new revenue by applying the extra 15 percentage points to the earnings above \$200,000 that people reported last year. Explain why the bracket is likely to raise less than this, even if top earners' hours barely change. Could raising the top rate further ever lower revenue? Explain.
+
+## Question 2
+
+A country taxes interest income at 40%, and interest paid on loans is not deductible. To encourage saving, it stops taxing interest income. Mira earns $I_0$ now and $I_1$ later, and the interest rate is $r$.
+
+a) Using a two-period graph of present and future consumption, show how the change affects Mira's budget constraint. Explain why the effect on her saving is ambiguous if she was saving before the change, and why the change has no effect on her if she was borrowing.
+
+b) Canada instead shelters interest only up to a limit, inside RRSPs and TFSAs. Explain why raising those limits could raise total (private plus government) saving by less than the extra contributions, or even lower it.
+
+## Question 3
+
+For each of the following, state whether it is true or false, and provide an explanation (all marks come from the explanation).
+
+a) Because owner-occupiers pay no rent, there is no income from owner-occupied housing for the tax system to miss.
+
+b) A higher tax rate on investment returns will lead investors to hold less of their wealth in risky assets.

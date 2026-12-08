@@ -1,0 +1,96 @@
+---
+title: "Externalities and Pigouvian Taxes: Answers"
+subtitle: "{{< var course.number >}} Public Economics: Taxation, {{< var course.semester >}}"
+format:
+  typst:
+    papersize: us-letter
+    margin:
+      x: 2.2cm
+      y: 2.4cm
+    mainfont: "Avenir Next"
+    fontsize: 10.5pt
+---
+
+```{r}
+#| include: false
+library(ggplot2)
+library(patchwork)
+knitr::opts_chunk$set(echo = FALSE, warning = FALSE, message = FALSE,
+                      fig.align = "center", dpi = 300)
+
+graph_theme <- theme_classic(base_size = 10) +
+  theme(axis.ticks = element_blank(),
+        axis.text = element_text(colour = "black", size = 10),
+        plot.title = element_text(size = 10, hjust = 0.5))
+```
+
+## Question 1
+
+For each of the following, discuss the nature of the externality and possible government response.
+
+a) Many owners in a downtown condo building rent their units to short-term visitors through an app. The visitors often party late at night. Residents also complain that the spread of short-term rentals has pushed up rents in the neighbourhood.
+
+> The late-night noise is a negative externality. It harms the other residents directly, not through a price, and neither the visitors nor the owners who rent to them pay for that harm, so there are more noisy stays than is efficient.
+>
+> The higher rents are not an externality. They work through the market: more demand for housing raises rents, and what tenants lose, landlords gain. That may be a concern for the distribution of income, but it isn't a source of inefficiency.
+>
+> Because the noise problem is inside one building, a private solution might work. There are only a few parties, and the condo board can set rules on short-term rentals and enforce them. If that fails, the government could tax each night of short-term rental, ideally at the marginal damage at the efficient number of stays (a Pigouvian tax). It could fine the noise itself, which targets the harm directly, much like an emissions fee. Or it could regulate short-term rentals with licences or limits on how many nights a unit can be rented.
+
+b) Homeowners who clear the snow from the public sidewalk in front of their houses make it safer for everyone who walks by.
+
+> This is a positive externality. Pedestrians benefit, but the homeowner isn't paid for that benefit, so they clear the sidewalk only as far as it is worth it to them, where their own marginal benefit equals their marginal cost. Less gets cleared than is efficient.
+>
+> A private bargain is unlikely. There are many pedestrians, each would rather someone else paid, and the transaction costs of getting them together would be high. The government could pay homeowners a subsidy equal to the external marginal benefit at the efficient amount of clearing, but that would be hard to run. More practical options are a bylaw that requires homeowners to clear their sidewalks within a set time after a snowfall, with fines for those who don't (many cities have one), or having the city clear the sidewalks itself and pay for it out of taxes.
+
+## Question 2
+
+Two steel plants each emit 100 tonnes of a pollutant a year. Plant A can cut its emissions cheaply by switching fuels; Plant B would need expensive new equipment. The government wants to cut total emissions by 60 tonnes.
+
+a) One proposal requires each plant to cut 30 tonnes. Another charges a fee on every tonne emitted. Using a graph of each plant's marginal abatement cost, explain why the fee can make the same total cut at a lower total cost. Which plant cuts more under the fee?
+
+```{r}
+#| fig-width: 6.4
+#| fig-height: 2.8
+# Example: MAC_A = 100 - E and MAC_B = 3(100 - E). A fee of 45 makes the
+# cuts add to 60 (A emits 55, B emits 85). Equal cuts leave both at 70.
+plant <- function(k, e_fee, name, lab_x, lab_y) {
+  ggplot() +
+    annotate("segment", x = max(0, 100 - 300 / k), xend = 100,
+             y = k * (100 - max(0, 100 - 300 / k)), yend = 0, linewidth = 0.7) +
+    annotate("segment", x = 0, xend = 100, y = 45, yend = 45, linetype = "dashed", colour = "grey40") +
+    annotate("segment", x = c(70, 0), xend = c(70, 70), y = c(0, k * 30), yend = c(k * 30, k * 30),
+             linetype = "dotted", colour = "grey40") +
+    annotate("segment", x = e_fee, xend = e_fee, y = 0, yend = 45, linetype = "dashed", colour = "grey40") +
+    annotate("text", x = lab_x, y = lab_y, label = paste0("MAC[", name, "]"),
+             parse = TRUE, hjust = 0, size = 3.4) +
+    scale_x_continuous(breaks = sort(c(e_fee, 70, 100)), limits = c(0, 104), expand = c(0, 0)) +
+    scale_y_continuous(breaks = 45, labels = "f", limits = c(0, 310), expand = c(0, 0)) +
+    labs(x = "Emissions (tonnes)", y = "$ per tonne", title = paste("Plant", name)) +
+    graph_theme
+}
+plant(1, 55, "A", 4, 125) + plant(3, 85, "B", 38, 205)
+```
+
+> In the graph, each plant's emissions are on the horizontal axis. Its marginal abatement cost (MAC) is zero at 100 tonnes, where it cuts nothing, and rises as it cuts more (moving left). Plant A's MAC is lower than Plant B's at every level of emissions, since its cuts are cheaper. If each plant has to cut 30 tonnes, both emit 70, and the dotted lines show that Plant A's MAC there is well below Plant B's. Moving one tonne of the cut from B to A would save the difference between the two, so equal cuts don't reach 60 tonnes at the lowest possible cost.
+>
+> With a fee $f$ on each tonne, a plant keeps cutting as long as cutting a tonne costs less than the fee it saves, so it stops where its MAC equals the fee. If the fee is set so that the two cuts add up to 60 tonnes, both plants end up with the same MAC, and no reshuffling of the cut between them can lower the total cost. Plant A, with the lower MAC, cuts more than 30 tonnes and Plant B cuts less. In the graph, Plant A emits 55 tonnes (a cut of 45) and Plant B emits 85 (a cut of 15). The total cost of each plant's cut is the area under its MAC between its emissions and 100 tonnes, and the two areas add up to less under the fee than under equal cuts.
+
+b) A third proposal issues 140 permits, each allowing one tonne a year, and lets the plants trade them. Explain why trading leads to the same emissions at each plant as the fee. Does it matter whether the government gives the permits away or auctions them? Is a 60-tonne cut necessarily efficient?
+
+> A permit lets a plant emit a tonne instead of cutting it, so each plant values a permit at its own MAC. Plant B has the higher MAC, so both plants gain if B buys permits from A at any price between the two plants' MACs. Trading continues until the two MACs are equal to each other and to the permit price. Total emissions are fixed at 140 tonnes, so the permit price ends up at the same level as the fee that cuts 60 tonnes, and each plant emits what it would under that fee.
+>
+> Whether the permits are given away or auctioned doesn't change how much each plant emits after trading, because either way each plant compares its MAC to the permit price. It does change who pays. Free permits are worth money to the plants that get them, while an auction raises revenue for the government, just as the fee does.
+>
+> A 60-tonne cut is cost-effective, but it isn't necessarily efficient. Efficiency requires the MAC of the last tonne cut to equal the marginal damage from that tonne. If the permit price is below the marginal damage, a bigger cut would be worth it. If it is above, the cut is too large.
+
+## Question 3
+
+For each of the following, state whether it is true or false, and provide an explanation (all marks come from the explanation).
+
+a) If a town gives a paper mill the legal right to pollute a river, the river will end up more polluted than if it gives the people downstream the right to clean water.
+
+> False, as long as the conditions of the Coase theorem hold: property rights are clearly defined, transaction costs are low, and the damage can be traced to the mill. If the mill has the right to pollute, the people downstream will pay it to cut output as long as the damage from a unit is greater than the mill's profit on that unit (its marginal benefit minus its marginal cost). If the people downstream have the right, the mill will pay them to let it produce as long as its profit on a unit is greater than the damage. Either way, bargaining stops at the same output, where the marginal damage equals the mill's profit on the last unit, and that is the efficient amount of pollution. The assignment of rights decides who pays whom, not how polluted the river ends up. If many people live downstream, though, transaction costs and free riding could stop them from bargaining with the mill, and then who holds the right could matter.
+
+b) Like other taxes, a Pigouvian tax on a polluting industry creates an excess burden.
+
+> False. Without the tax, the industry produces where private marginal benefit equals private marginal cost. That is more than the efficient amount, because the last units cost society more (private marginal cost plus marginal damage) than they are worth. A tax equal to the marginal damage at the efficient output makes producers face the full social cost of each unit, so output falls to the efficient level, where social marginal benefit equals social marginal cost. The tax removes a deadweight loss instead of creating one, so it is an efficiency gain. The revenue it raises is a transfer from the industry to the government, not a cost to society. The statement would be true of a Pigouvian tax set higher than the marginal damage at the efficient output, since that would stop units that are worth more than their full social cost.

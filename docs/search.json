@@ -5040,5 +5040,41 @@
     "title": "EC313 - Taxation",
     "section": "Why the GST Taxes Consumption, Not Income",
     "text": "Why the GST Taxes Consumption, Not Income\n\nValue added equals all income: wages, interest, rent and profit\nA consumption-type VAT like the GST subtracts investment goods from value added\nSaving pays for those investment goods, so income that’s saved isn’t taxed\nThat leaves only consumption\n\n\n\n\n\n\n\nWhat the GST Taxes\n\n\nValue added (income) − investment goods (saving) = consumption\n\n\n\n\nInterest is part of value added, just like wages. Where income comes from doesn’t matter, only whether it’s saved or consumed. Saved income is taxed later, when it’s spent on consumption.\nThe bread example on slide 18 has no investment goods, so value added, income and consumption are all $1,000.\nThis is for the economy as a whole. Saving equals investment here because we’re leaving out government and trade."
+  },
+  {
+    "objectID": "content/taxbehaviour.html#practice-questions",
+    "href": "content/taxbehaviour.html#practice-questions",
+    "title": "Personal Taxation and Behaviour",
+    "section": "Practice Questions",
+    "text": "Practice Questions\nPractice short-answer questions for this topic are here, and the answers are here. Try the questions on your own before looking at the answers.",
+    "crumbs": [
+      "Content",
+      "Course content",
+      "Personal Taxation and Behaviour"
+    ]
+  },
+  {
+    "objectID": "content/constax.html#practice-questions",
+    "href": "content/constax.html#practice-questions",
+    "title": "Consumption Taxes",
+    "section": "Practice Questions",
+    "text": "Practice Questions\nPractice short-answer questions for this topic are here, and the answers are here. Try the questions on your own before looking at the answers.",
+    "crumbs": [
+      "Content",
+      "Course content",
+      "Consumption Taxes"
+    ]
+  },
+  {
+    "objectID": "content/externalities.html#practice-questions",
+    "href": "content/externalities.html#practice-questions",
+    "title": "Externalities and Pigouvian Taxes",
+    "section": "Practice Questions",
+    "text": "Practice Questions\nPractice short-answer questions for this topic are here, and the answers are here. Try the questions on your own before looking at the answers.",
+    "crumbs": [
+      "Content",
+      "Course content",
+      "Externalities and Pigouvian Taxes"
+    ]
   }
 ]

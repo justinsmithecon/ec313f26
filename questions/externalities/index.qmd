@@ -1,0 +1,38 @@
+---
+title: "Externalities and Pigouvian Taxes: Practice Questions"
+subtitle: "{{< var course.number >}} Public Economics: Taxation, {{< var course.semester >}}"
+format:
+  typst:
+    papersize: us-letter
+    margin:
+      x: 2.2cm
+      y: 2.4cm
+    mainfont: "Avenir Next"
+    fontsize: 10.5pt
+---
+
+Answers are posted on the course website.
+
+## Question 1
+
+For each of the following, discuss the nature of the externality and possible government response.
+
+a) Many owners in a downtown condo building rent their units to short-term visitors through an app. The visitors often party late at night. Residents also complain that the spread of short-term rentals has pushed up rents in the neighbourhood.
+
+b) Homeowners who clear the snow from the public sidewalk in front of their houses make it safer for everyone who walks by.
+
+## Question 2
+
+Two steel plants each emit 100 tonnes of a pollutant a year. Plant A can cut its emissions cheaply by switching fuels; Plant B would need expensive new equipment. The government wants to cut total emissions by 60 tonnes.
+
+a) One proposal requires each plant to cut 30 tonnes. Another charges a fee on every tonne emitted. Using a graph of each plant's marginal abatement cost, explain why the fee can make the same total cut at a lower total cost. Which plant cuts more under the fee?
+
+b) A third proposal issues 140 permits, each allowing one tonne a year, and lets the plants trade them. Explain why trading leads to the same emissions at each plant as the fee. Does it matter whether the government gives the permits away or auctions them? Is a 60-tonne cut necessarily efficient?
+
+## Question 3
+
+For each of the following, state whether it is true or false, and provide an explanation (all marks come from the explanation).
+
+a) If a town gives a paper mill the legal right to pollute a river, the river will end up more polluted than if it gives the people downstream the right to clean water.
+
+b) Like other taxes, a Pigouvian tax on a polluting industry creates an excess burden.
