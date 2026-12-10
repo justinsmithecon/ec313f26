@@ -2,6 +2,14 @@
 title: "Assignment 2"
 ---
 
+::: {.callout-warning title="Answer Key"}
+You can download the solutions using the links below
+
+[{{< fa solid file-export >}} `ec313assign2-key.qmd`](/assignments/files/ec313assign2-key.qmd){download="ec313assign2-key.qmd"}
+
+[{{< fa solid file-export >}} `ec313assign2-key.pdf`](/assignments/files/ec313assign2-key.pdf)
+:::
+
 ## Description
 
 The GST is often called regressive, because lower-income households
